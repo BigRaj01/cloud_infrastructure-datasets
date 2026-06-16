@@ -1,0 +1,1001 @@
+event_id,timestamp,provider,service,event_type,duration_sec,success,team,environment,cost_impact_usd
+EVT158492,2021-10-04,Oracle Cloud,Heroku,Failover,3194,True,Frontend,dev,-95.56
+EVT900375,2025-01-24,IBM Cloud,AKS,Restore,2630,True,Data,staging,138.35
+EVT447454,2025-05-04,Linode,Fargate,Scale Up,356,True,Security,qa,11.01
+EVT400612,2025-05-06,GCP,EKS,Patch,2392,True,Frontend,qa,443.1
+EVT700381,2022-11-08,GCP,App Engine,Patch,1381,True,ML,dev,255.77
+EVT853069,2025-06-19,DigitalOcean,AKS,Failover,1742,False,Backend,dev,-15.66
+EVT200692,2022-09-18,Oracle Cloud,AKS,Restore,1256,True,Frontend,qa,455.71
+EVT802543,2020-12-17,Cloudflare,Heroku,Deploy,2721,True,DevOps,staging,270.33
+EVT774812,2025-03-17,Linode,AKS,Migration,1292,True,Security,staging,331.4
+EVT252682,2020-03-08,IBM Cloud,App Engine,Backup,2117,True,Backend,prod,74.61
+EVT899058,2024-11-03,Hetzner,AKS,Patch,935,True,Backend,prod,430.23
+EVT394259,2024-10-06,GCP,Lambda,Deploy,67,True,DevOps,staging,-60.45
+EVT544903,2021-09-11,IBM Cloud,AKS,Rollback,1160,True,Data,qa,201.3
+EVT809847,2020-02-26,DigitalOcean,App Engine,Failover,570,True,Data,qa,-85.88
+EVT792682,2020-09-16,Hetzner,EKS,Restart,2312,False,Data,qa,267.55
+EVT871784,2025-06-01,Vultr,Fargate,Scale Up,1444,False,Security,qa,288.78
+EVT420570,2020-06-08,GCP,Lambda,Patch,68,False,Security,qa,371.76
+EVT748153,2023-06-29,Hetzner,Fargate,Scale Up,2874,False,Security,qa,14.0
+EVT692169,2022-04-21,Vultr,EKS,Deploy,1819,True,DevOps,dev,199.46
+EVT150041,2023-09-09,DigitalOcean,AKS,Scale Up,191,True,DevOps,staging,430.62
+EVT926551,2024-08-30,Linode,EKS,Restart,588,True,Security,dev,459.16
+EVT860192,2021-04-02,Oracle Cloud,AKS,Scale Down,3134,True,Platform,dev,39.38
+EVT217134,2022-04-12,GCP,ECS,Migration,3030,False,Frontend,dev,446.73
+EVT533394,2023-04-07,Linode,EKS,Backup,473,True,ML,dev,438.51
+EVT930269,2020-08-13,GCP,App Engine,Backup,2237,False,Backend,staging,249.74
+EVT306835,2022-10-10,GCP,App Engine,Patch,2117,False,DevOps,staging,141.41
+EVT236553,2021-03-06,Hetzner,AKS,Restart,1393,False,Security,qa,344.46
+EVT991998,2021-02-26,Linode,GKE,Restart,1896,False,Frontend,prod,211.5
+EVT124181,2022-01-01,Linode,GKE,Rollback,3360,False,ML,dev,279.28
+EVT392650,2020-04-10,AWS,AKS,Backup,3385,False,Platform,dev,1.99
+EVT421744,2025-04-03,Oracle Cloud,Fargate,Failover,3387,True,Data,qa,156.66
+EVT154693,2021-08-09,IBM Cloud,Heroku,Migration,3223,False,DevOps,prod,223.14
+EVT179714,2022-04-13,GCP,Heroku,Scale Up,3035,False,Security,qa,286.77
+EVT410218,2024-08-13,Linode,Fargate,Restart,2413,False,Data,dev,124.94
+EVT231519,2022-08-05,Oracle Cloud,Lambda,Rollback,2628,True,Frontend,qa,197.3
+EVT996492,2021-08-06,GCP,Lambda,Patch,1140,False,Frontend,qa,258.3
+EVT767706,2024-07-11,AWS,Fargate,Failover,3214,True,Data,qa,285.16
+EVT972859,2021-09-24,DigitalOcean,App Engine,Scale Down,114,True,DevOps,qa,17.5
+EVT913928,2025-03-15,IBM Cloud,GKE,Scale Up,1933,True,Frontend,staging,-34.93
+EVT292348,2023-03-22,Vultr,App Engine,Migration,1839,True,Frontend,prod,120.04
+EVT458539,2024-06-02,Azure,App Engine,Rollback,2045,False,Frontend,dev,158.64
+EVT263591,2025-03-05,Hetzner,Cloud Run,Scale Up,3115,False,Backend,qa,84.68
+EVT629830,2024-03-04,Azure,AKS,Deploy,762,True,DevOps,dev,-56.29
+EVT538712,2021-08-22,Cloudflare,ECS,Deploy,1879,True,Data,dev,-6.17
+EVT164698,2025-05-07,GCP,Cloud Run,Restore,1894,False,DevOps,qa,170.85
+EVT343136,2022-06-18,Azure,App Engine,Deploy,230,True,Backend,prod,340.86
+EVT459107,2022-03-09,Cloudflare,Lambda,Scale Up,247,False,Security,prod,153.48
+EVT464248,2020-03-26,Hetzner,Fly.io,Migration,2578,True,Security,dev,449.16
+EVT645088,2021-06-03,IBM Cloud,App Engine,Scale Up,895,False,Frontend,dev,-56.69
+EVT878776,2020-02-25,AWS,AKS,Deploy,2207,False,Data,qa,348.04
+EVT411926,2020-04-29,Hetzner,AKS,Scale Down,768,True,Platform,dev,-28.11
+EVT970628,2022-08-12,DigitalOcean,GKE,Failover,1546,False,ML,staging,434.34
+EVT527550,2020-02-26,DigitalOcean,Heroku,Migration,1453,True,DevOps,dev,307.25
+EVT322084,2021-07-07,Azure,AKS,Deploy,2033,True,Frontend,staging,-52.8
+EVT818081,2020-04-02,Linode,Fargate,Scale Up,684,True,ML,qa,52.28
+EVT726472,2024-11-17,DigitalOcean,Heroku,Failover,793,False,Data,dev,-1.36
+EVT862966,2022-03-25,AWS,GKE,Backup,3174,False,Security,qa,300.61
+EVT655524,2022-07-11,Oracle Cloud,Heroku,Restore,239,True,DevOps,prod,383.93
+EVT134693,2023-08-30,DigitalOcean,AKS,Failover,621,True,ML,staging,118.47
+EVT272384,2020-10-29,Oracle Cloud,Fargate,Backup,1378,True,Frontend,dev,377.39
+EVT940840,2020-03-02,Hetzner,Lambda,Scale Up,1086,False,ML,qa,229.33
+EVT529666,2020-03-11,IBM Cloud,GKE,Scale Up,1717,True,Data,dev,94.93
+EVT426099,2020-09-22,Linode,Fly.io,Scale Down,809,False,DevOps,staging,-27.54
+EVT412302,2023-10-04,Hetzner,GKE,Migration,2514,True,Frontend,qa,301.64
+EVT176399,2020-04-13,Azure,Fly.io,Migration,2716,False,Frontend,dev,-50.47
+EVT884576,2020-04-01,IBM Cloud,Lambda,Backup,1909,True,Backend,qa,175.04
+EVT134479,2021-11-07,AWS,Lambda,Patch,1698,True,Backend,qa,390.51
+EVT889587,2021-07-15,Hetzner,Cloud Run,Patch,3316,False,DevOps,dev,222.38
+EVT474634,2024-11-21,GCP,GKE,Failover,2434,True,Data,dev,351.64
+EVT867608,2021-04-26,Azure,AKS,Migration,1992,True,Platform,prod,-53.84
+EVT615254,2022-11-07,DigitalOcean,GKE,Scale Up,1428,True,Security,qa,7.13
+EVT709977,2020-06-07,Hetzner,Fly.io,Restart,576,True,Backend,staging,454.43
+EVT358749,2023-01-23,IBM Cloud,GKE,Restore,1819,False,Platform,qa,479.99
+EVT509219,2020-06-26,Linode,ECS,Patch,2788,False,Backend,staging,301.93
+EVT481723,2024-09-17,Vultr,Heroku,Scale Down,1790,False,DevOps,qa,251.18
+EVT326794,2021-04-26,IBM Cloud,EKS,Restore,828,True,Data,staging,135.42
+EVT766380,2020-08-18,DigitalOcean,Fly.io,Scale Up,3494,False,Data,qa,129.53
+EVT642812,2020-02-18,Vultr,EKS,Backup,2416,False,Data,dev,43.15
+EVT126470,2020-04-11,Azure,AKS,Backup,1498,True,ML,staging,315.15
+EVT791025,2024-07-25,AWS,Cloud Run,Backup,3583,True,ML,staging,236.19
+EVT346271,2025-01-06,Oracle Cloud,Fargate,Rollback,1089,True,Security,prod,29.55
+EVT595212,2021-08-14,Linode,AKS,Backup,3395,True,ML,staging,278.52
+EVT818524,2022-04-14,Vultr,Fly.io,Restart,3585,False,Frontend,staging,199.25
+EVT536823,2024-02-27,Azure,Fly.io,Scale Down,2990,True,Data,staging,-15.21
+EVT424403,2020-03-01,Linode,AKS,Restore,355,False,ML,prod,278.37
+EVT799479,2022-05-02,GCP,Heroku,Deploy,2419,True,ML,prod,57.66
+EVT755329,2021-03-01,Oracle Cloud,ECS,Scale Up,1797,True,Frontend,dev,97.59
+EVT233194,2021-01-15,Linode,App Engine,Failover,1065,True,Data,qa,39.54
+EVT240352,2023-11-13,Linode,AKS,Scale Up,609,True,Platform,dev,498.0
+EVT349679,2020-10-26,DigitalOcean,EKS,Rollback,1612,True,Platform,staging,240.02
+EVT564089,2021-06-03,DigitalOcean,GKE,Rollback,2891,False,Frontend,prod,153.25
+EVT673199,2022-03-28,Azure,Cloud Run,Failover,3213,False,DevOps,staging,19.58
+EVT545888,2022-05-22,AWS,App Engine,Backup,1330,True,Security,qa,137.07
+EVT419633,2025-01-31,Linode,GKE,Rollback,2102,True,Backend,staging,295.01
+EVT575502,2020-11-13,Oracle Cloud,Fly.io,Rollback,2392,True,ML,dev,484.03
+EVT445627,2025-03-12,DigitalOcean,EKS,Migration,895,False,ML,dev,498.14
+EVT926034,2020-05-09,Hetzner,Fargate,Migration,2662,False,Frontend,prod,464.93
+EVT725942,2022-02-15,Hetzner,Fly.io,Backup,1667,True,Security,staging,-17.25
+EVT496612,2021-07-16,IBM Cloud,Fly.io,Failover,3253,False,Security,prod,408.53
+EVT345887,2022-07-11,AWS,Cloud Run,Scale Down,2789,False,Backend,dev,264.26
+EVT992928,2022-05-06,Azure,ECS,Scale Down,495,False,Data,qa,358.37
+EVT842604,2025-01-18,IBM Cloud,AKS,Scale Up,599,True,Platform,staging,307.84
+EVT237562,2025-06-03,GCP,Fly.io,Backup,790,True,Security,prod,450.06
+EVT369875,2022-06-27,Oracle Cloud,GKE,Backup,1343,True,DevOps,staging,254.55
+EVT483101,2023-01-11,Oracle Cloud,Heroku,Patch,65,True,Backend,staging,184.37
+EVT125580,2021-09-03,DigitalOcean,Lambda,Patch,363,True,Frontend,qa,339.12
+EVT804724,2023-12-22,IBM Cloud,Lambda,Rollback,2858,False,DevOps,prod,436.29
+EVT499210,2021-04-16,Oracle Cloud,App Engine,Restart,1832,True,Security,dev,422.98
+EVT321435,2021-05-12,Vultr,AKS,Patch,1244,True,Data,qa,226.71
+EVT247578,2023-11-12,Azure,EKS,Migration,2214,True,ML,dev,104.6
+EVT677824,2023-11-09,AWS,AKS,Restore,1248,False,Data,prod,304.57
+EVT537905,2023-03-19,GCP,Fly.io,Restore,354,False,Security,staging,121.49
+EVT407586,2023-05-07,Cloudflare,Lambda,Rollback,1243,False,Backend,qa,103.23
+EVT310038,2021-03-20,Vultr,ECS,Rollback,3227,True,Data,qa,315.4
+EVT989929,2022-03-01,GCP,ECS,Rollback,1763,True,Frontend,dev,44.6
+EVT574664,2023-10-28,AWS,Fargate,Scale Down,1571,False,DevOps,staging,198.89
+EVT372274,2022-09-17,AWS,ECS,Failover,3088,False,Backend,prod,4.45
+EVT575455,2024-06-04,Vultr,Fly.io,Restart,3512,True,Security,qa,273.08
+EVT572961,2020-10-14,Cloudflare,ECS,Backup,581,True,Frontend,prod,232.77
+EVT277946,2023-06-09,Oracle Cloud,GKE,Failover,3101,True,Security,qa,433.32
+EVT678765,2025-03-10,Linode,App Engine,Restore,1582,False,Data,dev,-91.44
+EVT916981,2024-12-14,GCP,Fly.io,Scale Up,2619,False,Frontend,staging,426.21
+EVT575058,2025-06-18,DigitalOcean,App Engine,Deploy,1071,False,Platform,prod,160.67
+EVT409288,2023-12-16,Oracle Cloud,Heroku,Restart,205,True,ML,qa,-24.58
+EVT497029,2022-09-03,DigitalOcean,Cloud Run,Patch,1807,False,Platform,prod,249.12
+EVT193336,2021-06-12,Azure,App Engine,Deploy,2530,False,Data,staging,145.21
+EVT866763,2020-04-25,Oracle Cloud,Heroku,Patch,2652,False,Backend,staging,13.9
+EVT320330,2020-10-31,Cloudflare,Fly.io,Migration,1996,True,Platform,dev,21.6
+EVT476368,2023-01-02,DigitalOcean,Fly.io,Failover,447,False,Platform,qa,145.58
+EVT637129,2022-01-11,Vultr,ECS,Failover,611,True,Frontend,dev,35.95
+EVT825944,2022-04-13,Oracle Cloud,ECS,Migration,728,False,DevOps,prod,176.88
+EVT221503,2025-05-30,Hetzner,App Engine,Scale Down,2613,False,ML,dev,108.26
+EVT304757,2023-05-25,IBM Cloud,App Engine,Deploy,1745,False,ML,staging,264.15
+EVT664258,2022-04-25,Oracle Cloud,EKS,Failover,2355,False,Security,staging,212.31
+EVT441071,2023-11-23,IBM Cloud,GKE,Backup,2382,True,Security,dev,447.42
+EVT189286,2021-10-01,Cloudflare,GKE,Restart,655,True,Frontend,dev,86.01
+EVT134786,2023-04-02,Hetzner,Fargate,Migration,607,False,Backend,dev,196.77
+EVT134596,2021-09-25,AWS,App Engine,Scale Up,3054,False,Security,qa,495.09
+EVT928659,2020-02-10,Oracle Cloud,App Engine,Restart,1896,False,Data,staging,-70.0
+EVT574771,2024-06-04,Linode,Fly.io,Failover,2005,False,DevOps,prod,249.67
+EVT514429,2023-12-12,DigitalOcean,GKE,Failover,3490,False,DevOps,qa,1.75
+EVT938859,2025-06-01,Oracle Cloud,Cloud Run,Migration,425,False,Security,prod,63.17
+EVT846735,2024-02-25,GCP,Fargate,Deploy,2107,True,ML,staging,-16.51
+EVT716076,2020-10-20,DigitalOcean,GKE,Scale Down,2537,True,DevOps,staging,251.09
+EVT473184,2020-04-01,GCP,GKE,Restart,1812,False,Security,qa,5.89
+EVT699984,2020-04-22,DigitalOcean,App Engine,Patch,523,True,Data,staging,316.53
+EVT129270,2021-06-01,Cloudflare,Fargate,Patch,1971,False,Frontend,qa,456.96
+EVT396955,2021-08-03,Azure,ECS,Scale Down,806,True,Platform,staging,366.1
+EVT992209,2023-07-23,Vultr,Heroku,Restart,2996,False,Frontend,prod,242.44
+EVT144085,2021-02-28,IBM Cloud,Heroku,Scale Down,3248,True,ML,staging,76.75
+EVT318579,2020-03-25,GCP,ECS,Deploy,1666,False,Security,dev,382.73
+EVT143012,2021-02-16,DigitalOcean,Fly.io,Scale Down,3586,False,DevOps,qa,309.71
+EVT875198,2024-12-15,Oracle Cloud,Lambda,Restart,2947,True,Platform,prod,474.27
+EVT837717,2024-09-04,Linode,GKE,Restore,2952,True,Platform,prod,275.33
+EVT657126,2020-11-22,GCP,ECS,Deploy,1781,True,ML,staging,476.95
+EVT170284,2022-12-17,Hetzner,Fargate,Restore,469,True,Security,prod,226.42
+EVT163696,2020-11-11,Oracle Cloud,Heroku,Restore,992,False,ML,qa,445.9
+EVT907775,2023-10-15,Azure,App Engine,Backup,2495,False,Backend,dev,153.85
+EVT383568,2023-09-12,GCP,GKE,Failover,2689,True,Frontend,dev,445.95
+EVT573282,2023-11-22,Azure,Heroku,Migration,1024,False,Backend,dev,384.35
+EVT795795,2020-11-17,Oracle Cloud,Heroku,Restart,2556,True,DevOps,staging,-57.81
+EVT764456,2021-12-07,Cloudflare,GKE,Restart,1318,True,ML,prod,260.9
+EVT124714,2023-09-03,Oracle Cloud,Fly.io,Patch,3147,False,Backend,qa,269.43
+EVT744734,2021-11-27,Oracle Cloud,Fly.io,Rollback,105,False,Platform,qa,35.89
+EVT323420,2025-02-26,Vultr,AKS,Backup,1577,False,Platform,staging,468.82
+EVT409840,2023-01-11,AWS,AKS,Restart,2366,False,Data,staging,41.28
+EVT684413,2022-01-11,Vultr,App Engine,Patch,3032,True,DevOps,prod,-99.03
+EVT217339,2023-07-23,DigitalOcean,Cloud Run,Restart,3174,False,ML,dev,194.77
+EVT248063,2020-01-09,Linode,Cloud Run,Deploy,1505,True,Platform,qa,-91.65
+EVT297950,2023-10-21,Azure,AKS,Rollback,2964,False,Data,dev,269.21
+EVT157306,2020-10-01,DigitalOcean,Cloud Run,Failover,2174,True,ML,prod,-84.37
+EVT318946,2020-12-26,AWS,Cloud Run,Rollback,2966,True,Backend,qa,-21.26
+EVT898950,2020-05-18,AWS,AKS,Failover,1864,True,ML,dev,390.53
+EVT569814,2021-10-31,DigitalOcean,GKE,Scale Up,1771,True,Data,prod,286.16
+EVT617860,2024-04-10,Cloudflare,ECS,Scale Down,856,True,Platform,staging,-4.98
+EVT208501,2022-08-14,Hetzner,ECS,Migration,3427,True,DevOps,staging,193.46
+EVT538192,2020-11-24,GCP,Lambda,Scale Down,1245,False,ML,dev,237.03
+EVT770025,2023-06-29,DigitalOcean,ECS,Patch,1634,True,DevOps,staging,258.76
+EVT860609,2021-10-29,Cloudflare,EKS,Failover,3011,False,Platform,dev,-54.95
+EVT413054,2022-10-17,DigitalOcean,Lambda,Backup,1756,True,Platform,qa,356.51
+EVT844457,2024-08-12,Azure,App Engine,Migration,1201,False,ML,qa,445.85
+EVT621886,2022-06-13,Hetzner,Fly.io,Patch,2724,False,Security,qa,191.66
+EVT104692,2021-10-20,GCP,Heroku,Migration,3533,False,Platform,prod,137.79
+EVT728177,2024-02-03,Cloudflare,ECS,Restart,3545,False,DevOps,prod,124.43
+EVT772307,2020-01-11,DigitalOcean,Fly.io,Scale Up,3582,False,Data,qa,-98.33
+EVT273740,2022-05-19,IBM Cloud,ECS,Failover,2051,False,DevOps,prod,371.09
+EVT413948,2023-11-11,Hetzner,ECS,Deploy,2841,False,Backend,staging,202.72
+EVT133200,2024-01-06,IBM Cloud,GKE,Migration,587,False,Frontend,prod,415.35
+EVT760229,2023-08-02,Azure,EKS,Failover,651,True,Frontend,staging,-34.06
+EVT903160,2024-05-07,Oracle Cloud,Heroku,Deploy,719,False,Frontend,qa,487.44
+EVT982796,2020-10-02,Linode,ECS,Scale Down,1332,True,Platform,dev,206.9
+EVT376357,2023-04-23,Linode,GKE,Patch,2750,True,Backend,dev,65.48
+EVT890408,2024-07-07,Vultr,Fly.io,Scale Down,2995,False,Backend,staging,98.9
+EVT792854,2021-08-23,Cloudflare,Fly.io,Failover,2800,True,Data,dev,33.7
+EVT465090,2025-03-03,Cloudflare,App Engine,Scale Up,551,False,Security,dev,-52.5
+EVT107355,2023-03-16,AWS,GKE,Restore,372,False,Security,dev,352.44
+EVT579736,2021-05-25,GCP,GKE,Rollback,1181,False,Backend,staging,154.18
+EVT126692,2023-03-02,Vultr,Fly.io,Rollback,3570,True,Frontend,prod,69.1
+EVT887850,2021-10-21,Cloudflare,ECS,Rollback,2538,False,Security,dev,-63.04
+EVT988035,2023-12-14,DigitalOcean,Fly.io,Backup,1508,True,Frontend,dev,114.57
+EVT871123,2021-07-12,Azure,GKE,Deploy,2938,False,Backend,prod,305.54
+EVT408709,2024-07-24,GCP,Heroku,Scale Up,2238,False,Frontend,dev,242.16
+EVT973630,2022-08-10,Vultr,Fargate,Scale Up,1333,False,DevOps,dev,86.5
+EVT450847,2024-12-21,GCP,Fly.io,Deploy,2355,True,Data,dev,400.95
+EVT896005,2022-08-12,AWS,Fargate,Failover,1557,True,Platform,qa,-44.39
+EVT802988,2022-05-17,Cloudflare,Cloud Run,Rollback,870,False,Platform,prod,3.1
+EVT668302,2021-06-21,Vultr,Lambda,Migration,3477,False,Platform,dev,252.78
+EVT482196,2023-01-07,Azure,Fargate,Backup,3024,True,Security,qa,249.82
+EVT987660,2020-09-26,Azure,ECS,Failover,3440,True,Platform,dev,133.2
+EVT805503,2023-10-07,IBM Cloud,Fly.io,Deploy,1786,True,Platform,staging,198.4
+EVT230461,2020-02-09,AWS,AKS,Scale Down,1455,True,Security,staging,-83.72
+EVT754217,2024-04-11,IBM Cloud,App Engine,Failover,2906,False,ML,prod,100.6
+EVT919059,2022-08-19,Oracle Cloud,Cloud Run,Failover,1075,True,ML,dev,456.37
+EVT792528,2022-05-16,Oracle Cloud,Lambda,Backup,1473,False,ML,prod,45.65
+EVT666872,2024-02-15,Linode,Heroku,Backup,3571,True,DevOps,prod,277.93
+EVT794487,2023-11-11,GCP,GKE,Scale Down,962,False,ML,dev,426.45
+EVT267600,2021-03-02,Oracle Cloud,GKE,Restart,968,True,Frontend,prod,277.7
+EVT563651,2020-01-26,Linode,GKE,Scale Up,2010,False,Platform,qa,43.99
+EVT881901,2022-11-10,Linode,Fly.io,Deploy,3452,True,Backend,staging,3.61
+EVT152965,2024-08-27,Vultr,AKS,Scale Up,226,False,Frontend,dev,295.29
+EVT851103,2021-05-04,DigitalOcean,GKE,Failover,2015,True,Data,dev,251.68
+EVT598923,2020-08-16,AWS,Cloud Run,Scale Up,2743,False,ML,prod,-91.08
+EVT919714,2024-11-07,Azure,Heroku,Restart,677,True,Frontend,prod,199.14
+EVT840821,2020-09-11,Vultr,Lambda,Rollback,982,False,Data,dev,25.77
+EVT136612,2021-04-04,AWS,App Engine,Backup,2355,True,Frontend,prod,198.81
+EVT333795,2021-05-18,DigitalOcean,Heroku,Rollback,957,False,ML,staging,356.04
+EVT149154,2020-06-16,DigitalOcean,AKS,Failover,2826,False,ML,qa,231.82
+EVT401730,2022-04-07,Azure,GKE,Rollback,1583,False,DevOps,prod,150.24
+EVT145672,2022-11-18,Azure,GKE,Scale Up,1102,True,Data,qa,159.62
+EVT853962,2023-07-27,DigitalOcean,Lambda,Migration,629,True,DevOps,staging,433.18
+EVT448856,2020-03-30,GCP,GKE,Scale Down,1114,False,ML,qa,225.06
+EVT822143,2024-12-11,Cloudflare,App Engine,Deploy,2421,True,Platform,prod,405.11
+EVT652223,2021-08-07,Vultr,Fly.io,Failover,1055,False,Frontend,dev,341.17
+EVT560511,2020-10-15,DigitalOcean,Cloud Run,Backup,3456,True,Security,prod,73.31
+EVT362884,2024-05-30,IBM Cloud,AKS,Rollback,1839,False,Data,staging,241.4
+EVT715304,2020-01-04,IBM Cloud,ECS,Patch,418,False,Frontend,dev,83.1
+EVT827465,2024-06-28,DigitalOcean,Fargate,Restart,2121,True,Platform,dev,343.55
+EVT267825,2021-10-11,Azure,Heroku,Restore,2192,False,Frontend,qa,90.8
+EVT118008,2024-12-17,Vultr,Fly.io,Scale Down,106,False,Backend,prod,185.4
+EVT685215,2021-08-24,Azure,GKE,Scale Down,2446,True,Backend,qa,321.74
+EVT747447,2025-04-26,Linode,App Engine,Restart,2163,True,ML,staging,192.61
+EVT607209,2025-01-07,Azure,Fargate,Rollback,1487,False,Platform,staging,-2.06
+EVT221200,2020-12-02,DigitalOcean,EKS,Scale Down,3494,True,Frontend,prod,11.62
+EVT597870,2020-10-08,Azure,Lambda,Backup,603,True,Data,dev,448.4
+EVT728305,2022-09-16,DigitalOcean,Lambda,Backup,206,True,Platform,qa,41.72
+EVT346143,2023-05-05,Cloudflare,Heroku,Restore,2010,False,Backend,staging,473.63
+EVT267037,2020-07-17,AWS,Heroku,Patch,2173,True,Security,qa,119.42
+EVT815533,2025-03-17,Vultr,AKS,Migration,932,True,DevOps,dev,380.06
+EVT908379,2024-04-17,DigitalOcean,GKE,Deploy,2285,False,Platform,prod,216.66
+EVT204554,2024-06-24,Cloudflare,Fly.io,Restart,747,True,Data,staging,71.19
+EVT917918,2023-08-08,AWS,ECS,Restart,782,True,Security,dev,103.64
+EVT950139,2021-09-24,Oracle Cloud,Lambda,Restart,2314,False,Security,prod,361.19
+EVT566418,2020-09-18,AWS,Cloud Run,Deploy,3399,True,Backend,dev,-11.01
+EVT912830,2021-02-05,AWS,EKS,Failover,2647,True,Security,qa,34.98
+EVT494453,2021-01-29,Oracle Cloud,AKS,Restart,2658,True,DevOps,qa,358.94
+EVT278999,2021-09-18,IBM Cloud,Fargate,Restore,984,True,Data,prod,437.36
+EVT187619,2025-02-08,Azure,App Engine,Backup,2542,False,ML,prod,-70.09
+EVT418020,2024-10-09,GCP,Fly.io,Restore,3429,True,Data,staging,497.84
+EVT405008,2023-08-27,Cloudflare,App Engine,Scale Up,157,False,Data,prod,113.4
+EVT955761,2025-01-29,Vultr,Lambda,Rollback,373,False,Data,dev,-35.96
+EVT525396,2022-01-03,AWS,GKE,Restore,202,True,Frontend,dev,78.06
+EVT121852,2024-03-18,Azure,Fargate,Backup,1601,True,DevOps,staging,33.36
+EVT507856,2020-10-08,DigitalOcean,Fargate,Patch,382,True,DevOps,prod,29.36
+EVT530966,2024-03-16,Vultr,App Engine,Backup,3531,False,Backend,qa,496.24
+EVT348276,2023-01-28,IBM Cloud,Fargate,Rollback,3056,False,Platform,dev,201.75
+EVT507273,2021-04-09,AWS,AKS,Rollback,717,True,ML,staging,15.2
+EVT303103,2024-10-13,Linode,AKS,Patch,3385,True,DevOps,staging,257.45
+EVT646617,2025-03-28,AWS,Lambda,Rollback,220,True,Data,staging,39.49
+EVT125825,2022-01-13,AWS,ECS,Backup,2763,False,ML,staging,305.89
+EVT267844,2024-11-04,Azure,Fly.io,Scale Up,1340,False,Platform,qa,102.0
+EVT956529,2024-03-27,IBM Cloud,Fargate,Migration,916,True,Data,prod,78.14
+EVT471091,2025-01-15,Cloudflare,EKS,Scale Down,1581,False,Backend,dev,499.42
+EVT994663,2024-12-26,IBM Cloud,AKS,Scale Down,1811,True,Frontend,qa,154.48
+EVT502626,2024-03-06,Azure,AKS,Migration,2863,False,Data,prod,195.81
+EVT775299,2022-06-20,Cloudflare,EKS,Restart,3301,False,Platform,dev,463.81
+EVT892858,2020-10-19,IBM Cloud,AKS,Deploy,1479,False,Frontend,staging,119.73
+EVT733642,2022-07-10,Vultr,EKS,Migration,1118,True,Data,prod,270.43
+EVT786816,2025-03-13,Hetzner,EKS,Scale Down,1193,False,Backend,prod,-34.88
+EVT148640,2020-09-08,DigitalOcean,ECS,Patch,965,False,Backend,prod,-42.48
+EVT878207,2023-08-02,DigitalOcean,Cloud Run,Scale Up,1049,True,DevOps,dev,-86.25
+EVT877340,2021-06-18,Oracle Cloud,Fargate,Failover,3236,True,Security,qa,402.64
+EVT128049,2022-12-23,Vultr,Lambda,Patch,2164,False,Frontend,staging,156.3
+EVT436264,2021-06-22,Vultr,Fargate,Patch,3140,False,ML,qa,55.96
+EVT466415,2024-02-11,IBM Cloud,AKS,Failover,2659,True,Security,dev,27.8
+EVT655951,2020-12-09,Linode,App Engine,Migration,2114,False,ML,qa,431.72
+EVT653647,2021-11-02,AWS,Fargate,Restore,3535,False,Platform,qa,455.84
+EVT900023,2021-10-12,Oracle Cloud,EKS,Restore,443,False,ML,prod,226.0
+EVT523680,2025-05-27,Linode,Heroku,Failover,1076,False,DevOps,prod,407.67
+EVT731713,2025-01-23,Oracle Cloud,AKS,Restart,1695,False,DevOps,staging,178.5
+EVT279388,2021-03-19,Linode,GKE,Deploy,3597,True,Security,staging,336.91
+EVT752937,2025-05-22,DigitalOcean,Fly.io,Migration,785,False,DevOps,qa,110.52
+EVT158288,2022-01-20,Oracle Cloud,AKS,Deploy,2309,True,Data,prod,32.76
+EVT761869,2020-02-11,GCP,Cloud Run,Restart,3310,False,Frontend,prod,273.07
+EVT605817,2020-11-18,Cloudflare,Cloud Run,Rollback,2699,True,Backend,qa,195.84
+EVT656359,2025-05-05,AWS,ECS,Failover,3202,True,Backend,dev,-76.12
+EVT195832,2022-07-23,GCP,Lambda,Deploy,3078,True,Security,qa,-83.23
+EVT582245,2020-07-26,Vultr,Cloud Run,Migration,3419,False,ML,prod,231.13
+EVT599218,2024-06-25,Oracle Cloud,Fargate,Scale Down,2614,True,Data,staging,168.46
+EVT739230,2020-12-12,Linode,Cloud Run,Migration,198,True,DevOps,prod,481.69
+EVT768221,2023-06-01,Linode,Fargate,Restart,216,True,ML,qa,-66.97
+EVT638584,2021-03-17,Azure,App Engine,Migration,1566,True,ML,prod,126.76
+EVT103389,2022-12-14,DigitalOcean,Lambda,Backup,172,True,Data,prod,397.61
+EVT205104,2020-01-13,Azure,AKS,Scale Up,2974,True,Backend,qa,235.76
+EVT328775,2024-11-24,Cloudflare,EKS,Patch,397,True,DevOps,prod,356.82
+EVT672580,2025-02-03,GCP,ECS,Failover,807,False,Security,prod,-96.89
+EVT500586,2025-02-18,Linode,ECS,Failover,2127,False,Platform,prod,-76.2
+EVT215221,2021-07-30,Cloudflare,Cloud Run,Rollback,339,False,Backend,staging,235.19
+EVT879809,2020-11-06,DigitalOcean,GKE,Failover,1566,False,Platform,staging,447.26
+EVT718737,2025-04-02,DigitalOcean,Heroku,Migration,502,False,Data,staging,-34.87
+EVT608225,2020-02-10,Azure,App Engine,Restart,3502,False,Platform,qa,89.69
+EVT137783,2025-06-13,Azure,Cloud Run,Scale Up,2937,True,Platform,staging,449.56
+EVT974334,2024-06-25,IBM Cloud,Heroku,Deploy,1362,False,Frontend,dev,-98.82
+EVT278917,2021-08-25,Azure,Cloud Run,Scale Up,1720,True,Backend,dev,7.66
+EVT220972,2023-09-12,Linode,App Engine,Restart,2066,False,Data,prod,406.32
+EVT303733,2020-11-10,AWS,AKS,Deploy,1645,True,Security,staging,269.37
+EVT768546,2020-09-23,AWS,Lambda,Rollback,3192,False,Data,qa,399.02
+EVT924019,2024-07-30,Linode,Cloud Run,Restart,2126,True,Backend,qa,232.78
+EVT623237,2025-02-10,Oracle Cloud,Fly.io,Deploy,184,False,ML,qa,38.23
+EVT831873,2023-03-30,Hetzner,ECS,Migration,3556,False,Platform,qa,4.78
+EVT496720,2020-03-05,Azure,Fly.io,Migration,2670,False,Platform,prod,444.16
+EVT768400,2020-03-26,IBM Cloud,Fargate,Rollback,1704,False,Platform,dev,418.95
+EVT970793,2025-06-09,DigitalOcean,Heroku,Restart,3006,False,Data,dev,180.66
+EVT851793,2025-04-22,GCP,Lambda,Backup,460,False,Backend,dev,0.39
+EVT626369,2024-03-08,Cloudflare,Lambda,Scale Up,2139,False,Platform,staging,-12.39
+EVT921024,2024-05-09,Azure,Fargate,Migration,1750,False,Frontend,dev,-23.15
+EVT419940,2024-04-22,Cloudflare,Cloud Run,Migration,2825,False,Frontend,dev,288.58
+EVT298290,2025-01-01,AWS,EKS,Scale Up,2639,True,Platform,dev,40.21
+EVT535910,2021-10-30,Cloudflare,Cloud Run,Patch,829,True,Backend,staging,488.13
+EVT420505,2024-06-04,DigitalOcean,Lambda,Scale Down,1434,False,Data,staging,491.51
+EVT911799,2024-04-08,Vultr,Fly.io,Migration,3347,False,Platform,qa,302.51
+EVT417997,2023-05-23,Azure,EKS,Scale Down,3450,True,DevOps,staging,39.66
+EVT766431,2022-08-13,Hetzner,GKE,Failover,324,False,Security,qa,189.09
+EVT108419,2020-07-22,IBM Cloud,GKE,Rollback,328,False,Security,prod,282.02
+EVT978421,2020-11-10,Oracle Cloud,GKE,Patch,1001,False,Backend,prod,-32.11
+EVT671849,2022-08-05,Hetzner,App Engine,Deploy,2367,True,Data,staging,439.02
+EVT570274,2024-12-08,DigitalOcean,EKS,Patch,1803,True,DevOps,dev,-61.39
+EVT787380,2025-04-06,Cloudflare,Heroku,Rollback,259,True,Security,dev,76.94
+EVT115865,2020-03-13,Azure,Fargate,Backup,927,True,Platform,prod,306.4
+EVT452214,2022-03-24,Cloudflare,Cloud Run,Scale Up,1833,False,Security,staging,232.17
+EVT974735,2023-07-20,Vultr,AKS,Migration,3541,True,Backend,qa,385.91
+EVT537446,2024-02-17,Oracle Cloud,GKE,Rollback,1272,True,DevOps,prod,175.28
+EVT339791,2024-10-26,Cloudflare,Heroku,Backup,326,False,DevOps,dev,410.32
+EVT294982,2022-06-03,IBM Cloud,AKS,Failover,909,True,Platform,qa,302.16
+EVT939700,2021-06-10,Hetzner,GKE,Restart,819,True,Platform,prod,147.82
+EVT415059,2023-12-22,Azure,Heroku,Failover,3417,False,Frontend,prod,113.46
+EVT398200,2023-09-06,Linode,Cloud Run,Scale Down,2289,False,Data,dev,-19.85
+EVT632990,2025-04-26,Cloudflare,Fargate,Scale Up,2674,False,Frontend,qa,447.5
+EVT682853,2025-04-14,Cloudflare,Heroku,Scale Up,771,False,Frontend,dev,315.16
+EVT127661,2024-01-31,IBM Cloud,AKS,Rollback,92,True,DevOps,dev,281.71
+EVT740771,2022-03-29,GCP,GKE,Backup,1829,False,Platform,dev,123.06
+EVT693358,2024-02-22,AWS,App Engine,Backup,2886,False,Data,staging,485.88
+EVT552058,2023-05-02,Azure,Lambda,Scale Down,2325,False,Platform,staging,455.83
+EVT866489,2024-09-06,AWS,EKS,Scale Up,2685,False,Security,dev,465.4
+EVT723741,2021-11-16,Azure,App Engine,Migration,2844,True,Data,qa,300.92
+EVT328795,2020-08-04,Azure,App Engine,Scale Up,1280,False,ML,qa,384.02
+EVT228988,2021-03-28,GCP,GKE,Rollback,1827,False,DevOps,qa,42.57
+EVT316257,2022-01-17,Vultr,Lambda,Migration,586,False,Platform,staging,-25.4
+EVT190747,2021-11-26,Hetzner,Fly.io,Restart,1280,True,ML,qa,431.54
+EVT598699,2020-05-23,Linode,GKE,Scale Down,1330,True,Frontend,prod,447.79
+EVT466807,2024-05-23,IBM Cloud,Heroku,Scale Up,1359,False,Backend,qa,27.75
+EVT545152,2024-05-28,IBM Cloud,Lambda,Scale Down,3509,True,Data,prod,360.35
+EVT100206,2023-08-12,Cloudflare,Fly.io,Scale Up,2255,False,Security,qa,235.01
+EVT260610,2023-09-27,Linode,Fargate,Patch,426,False,Backend,qa,294.39
+EVT928568,2020-10-07,AWS,Fly.io,Backup,3532,False,DevOps,qa,125.3
+EVT721578,2020-07-31,Azure,Heroku,Patch,3508,False,ML,dev,239.22
+EVT388663,2021-08-19,GCP,ECS,Restart,3370,True,Backend,prod,359.51
+EVT187865,2020-06-27,DigitalOcean,ECS,Restore,1306,False,DevOps,staging,132.1
+EVT983982,2020-09-13,GCP,Heroku,Deploy,1615,True,Security,staging,350.12
+EVT528681,2021-05-26,Azure,Lambda,Patch,3034,True,ML,dev,420.18
+EVT251638,2023-05-02,GCP,ECS,Patch,1639,True,Backend,prod,401.91
+EVT870364,2024-07-20,Oracle Cloud,Fly.io,Restore,1798,True,Security,dev,206.7
+EVT814725,2021-10-20,IBM Cloud,Cloud Run,Scale Down,126,True,Data,dev,369.54
+EVT954457,2023-10-15,Linode,Fargate,Backup,1196,True,Security,dev,439.22
+EVT961750,2024-09-18,DigitalOcean,GKE,Restore,865,True,Data,staging,20.38
+EVT283523,2024-12-18,DigitalOcean,Lambda,Scale Down,2895,False,Backend,prod,99.51
+EVT870280,2021-12-24,Linode,Heroku,Migration,1659,True,Data,prod,12.1
+EVT452907,2020-02-17,Linode,ECS,Migration,1752,True,Data,dev,-88.43
+EVT478563,2023-12-28,Azure,ECS,Rollback,198,False,ML,qa,123.47
+EVT988547,2024-02-14,Oracle Cloud,AKS,Migration,3131,False,Data,dev,419.39
+EVT780011,2023-12-23,IBM Cloud,GKE,Scale Up,2759,False,DevOps,dev,17.3
+EVT557128,2022-12-01,IBM Cloud,Heroku,Scale Down,1308,False,DevOps,prod,-96.79
+EVT170521,2023-02-04,Azure,EKS,Restore,2004,True,Data,staging,218.7
+EVT678185,2020-09-06,Cloudflare,Lambda,Failover,2591,True,Data,prod,239.83
+EVT630530,2023-04-28,Cloudflare,Lambda,Restore,3449,True,ML,qa,425.15
+EVT234821,2020-07-16,Hetzner,App Engine,Deploy,403,True,Data,dev,173.96
+EVT880630,2020-01-17,GCP,Heroku,Deploy,2134,False,Security,qa,310.2
+EVT434922,2024-03-14,Azure,AKS,Migration,542,False,ML,prod,100.27
+EVT819453,2022-11-27,Cloudflare,Lambda,Scale Up,2095,True,Platform,qa,423.38
+EVT453365,2024-06-13,GCP,Fargate,Backup,827,True,Backend,prod,407.45
+EVT905047,2024-07-04,Linode,Cloud Run,Failover,1012,True,Backend,dev,-17.43
+EVT931627,2024-03-03,Linode,ECS,Scale Up,3213,False,Frontend,staging,471.47
+EVT543624,2023-09-12,DigitalOcean,GKE,Rollback,3533,True,Frontend,qa,352.07
+EVT544448,2023-07-06,DigitalOcean,GKE,Migration,883,True,Data,staging,181.28
+EVT904538,2021-11-06,IBM Cloud,Heroku,Scale Down,1698,True,ML,prod,421.07
+EVT304705,2021-08-11,GCP,Lambda,Patch,101,True,Backend,dev,141.35
+EVT848271,2022-08-27,IBM Cloud,Fly.io,Migration,3468,False,Frontend,qa,80.91
+EVT881085,2021-08-28,Hetzner,App Engine,Restart,2908,False,ML,staging,-31.06
+EVT988505,2024-12-25,Linode,Lambda,Failover,2289,True,DevOps,staging,436.57
+EVT441815,2022-11-10,Vultr,Fargate,Backup,1149,True,Platform,dev,-65.15
+EVT906908,2020-05-13,DigitalOcean,GKE,Scale Down,1276,False,Frontend,prod,227.28
+EVT794947,2022-05-01,DigitalOcean,ECS,Failover,2309,False,Security,staging,227.31
+EVT927539,2021-06-29,IBM Cloud,Fargate,Backup,325,True,Frontend,prod,-0.8
+EVT880419,2021-05-03,Vultr,Lambda,Restart,3543,True,DevOps,qa,121.19
+EVT581008,2024-08-20,Azure,Fly.io,Failover,1829,False,Platform,qa,120.01
+EVT901566,2020-11-17,AWS,ECS,Backup,2592,True,Platform,staging,435.18
+EVT344419,2021-03-14,Hetzner,Fargate,Backup,1865,False,Frontend,prod,-79.92
+EVT871081,2025-01-08,Vultr,Cloud Run,Scale Down,2402,False,DevOps,prod,211.86
+EVT838841,2020-04-22,AWS,Lambda,Restart,149,True,Frontend,staging,186.41
+EVT817411,2020-08-20,Linode,Lambda,Scale Up,3345,True,Backend,prod,298.59
+EVT558377,2022-03-24,Hetzner,Cloud Run,Migration,2881,False,DevOps,dev,184.93
+EVT929089,2022-11-06,Linode,Fly.io,Backup,2159,False,Frontend,qa,271.53
+EVT472788,2022-08-10,Cloudflare,Fargate,Rollback,410,False,Platform,prod,174.86
+EVT730840,2024-09-21,IBM Cloud,ECS,Rollback,2656,True,Data,staging,379.95
+EVT769638,2024-01-09,Cloudflare,App Engine,Rollback,89,True,Backend,qa,302.37
+EVT517028,2022-03-14,Vultr,ECS,Restore,2709,False,Backend,prod,-87.47
+EVT296382,2025-04-13,Hetzner,App Engine,Deploy,2632,True,DevOps,dev,449.52
+EVT374231,2020-07-11,GCP,Cloud Run,Scale Up,166,False,Data,dev,406.34
+EVT945720,2021-04-01,Oracle Cloud,App Engine,Scale Up,3442,False,ML,dev,185.83
+EVT155621,2021-05-24,Cloudflare,ECS,Rollback,129,False,Platform,staging,353.1
+EVT719276,2022-09-05,AWS,Cloud Run,Patch,848,False,ML,qa,139.06
+EVT250447,2023-11-23,Cloudflare,Fargate,Migration,2015,False,Backend,prod,469.9
+EVT999039,2021-02-05,DigitalOcean,Cloud Run,Patch,1659,True,Frontend,staging,492.29
+EVT226345,2021-12-06,Oracle Cloud,Heroku,Scale Down,2806,False,ML,dev,47.02
+EVT169611,2020-12-31,AWS,EKS,Restore,3142,False,ML,prod,87.09
+EVT916536,2020-03-01,Azure,Cloud Run,Rollback,2779,False,DevOps,staging,142.67
+EVT363746,2021-01-10,Oracle Cloud,Fargate,Scale Down,896,True,Backend,dev,390.35
+EVT256346,2021-09-29,GCP,Cloud Run,Backup,512,False,Platform,qa,-2.53
+EVT178493,2024-04-04,Linode,Fargate,Failover,3501,False,Security,staging,477.09
+EVT772966,2023-06-02,Azure,GKE,Deploy,3345,True,Data,staging,197.44
+EVT380563,2023-01-14,Azure,GKE,Patch,360,False,Platform,dev,490.74
+EVT867599,2025-03-26,Linode,Fly.io,Migration,971,True,Backend,staging,64.32
+EVT163299,2023-09-18,IBM Cloud,Fly.io,Migration,3349,True,ML,qa,319.46
+EVT763897,2021-10-15,GCP,Fly.io,Migration,1611,True,Data,prod,65.81
+EVT607758,2020-04-15,Hetzner,App Engine,Restore,2828,False,Platform,qa,-2.25
+EVT907566,2025-03-05,Oracle Cloud,Fargate,Restore,1528,False,Data,prod,305.66
+EVT585603,2020-09-08,Azure,GKE,Failover,2424,True,Platform,prod,195.59
+EVT856351,2024-03-01,Linode,EKS,Backup,2613,True,DevOps,staging,2.76
+EVT559857,2023-03-28,Hetzner,AKS,Restart,1258,False,Backend,qa,203.46
+EVT988885,2021-08-17,Oracle Cloud,EKS,Deploy,903,False,ML,prod,152.03
+EVT921132,2025-06-03,IBM Cloud,ECS,Patch,3418,False,Security,prod,295.21
+EVT996897,2023-01-11,Hetzner,Heroku,Restart,2466,False,Security,dev,261.33
+EVT302805,2023-12-02,Azure,EKS,Scale Down,2961,True,Backend,qa,231.74
+EVT522219,2022-10-23,Linode,EKS,Scale Down,1931,False,Frontend,qa,218.78
+EVT924317,2024-10-24,IBM Cloud,App Engine,Backup,2893,False,Frontend,staging,-97.45
+EVT250273,2021-06-17,Hetzner,Cloud Run,Scale Down,78,True,Backend,staging,-9.94
+EVT462819,2022-08-01,DigitalOcean,EKS,Restart,316,True,Backend,qa,135.94
+EVT889016,2021-05-03,DigitalOcean,EKS,Failover,1156,False,Frontend,qa,39.45
+EVT400385,2024-04-26,Cloudflare,AKS,Migration,1733,True,Backend,dev,194.79
+EVT549283,2020-01-05,Oracle Cloud,Heroku,Scale Up,3304,True,Data,prod,-63.48
+EVT251506,2021-06-06,DigitalOcean,Heroku,Restore,2777,False,Frontend,prod,277.38
+EVT787071,2023-04-18,Oracle Cloud,Fly.io,Failover,3437,False,ML,qa,261.83
+EVT790002,2024-11-23,Oracle Cloud,Fly.io,Scale Down,1011,True,Security,staging,216.19
+EVT958717,2022-05-29,Vultr,Heroku,Scale Down,2264,False,ML,staging,107.3
+EVT228723,2025-05-19,Linode,Lambda,Restore,3570,False,ML,prod,446.63
+EVT497298,2021-12-14,Azure,AKS,Scale Down,1367,True,Data,staging,187.95
+EVT614314,2021-04-21,DigitalOcean,AKS,Rollback,2379,True,Data,dev,454.15
+EVT725820,2022-04-07,AWS,Lambda,Scale Down,1190,True,ML,dev,-65.49
+EVT513779,2022-08-07,Azure,AKS,Migration,2719,False,Backend,prod,438.96
+EVT571359,2022-04-07,Linode,Fargate,Backup,3308,False,Data,staging,320.74
+EVT605571,2020-06-03,Vultr,GKE,Failover,190,False,Security,qa,58.86
+EVT551101,2022-10-23,Cloudflare,Fly.io,Scale Down,894,True,Frontend,staging,315.29
+EVT394261,2020-03-28,Hetzner,AKS,Restart,579,False,DevOps,prod,325.51
+EVT353349,2020-11-06,IBM Cloud,Heroku,Backup,2045,True,Data,dev,-34.79
+EVT662609,2021-07-14,Cloudflare,GKE,Failover,2202,False,Platform,qa,-51.36
+EVT248091,2023-04-03,IBM Cloud,EKS,Migration,980,False,Data,staging,58.65
+EVT522529,2024-10-03,Oracle Cloud,Fly.io,Restore,1431,False,Platform,staging,384.8
+EVT792605,2023-12-03,Vultr,App Engine,Deploy,51,False,Backend,dev,406.09
+EVT632804,2023-08-20,DigitalOcean,Heroku,Deploy,115,False,Data,staging,370.48
+EVT380751,2023-08-13,DigitalOcean,EKS,Patch,270,False,ML,prod,86.28
+EVT892233,2022-08-14,Oracle Cloud,App Engine,Failover,2002,False,Frontend,staging,401.81
+EVT933460,2021-10-20,Oracle Cloud,ECS,Restart,2538,False,DevOps,prod,192.39
+EVT856650,2025-02-23,Cloudflare,Fly.io,Backup,1874,True,Backend,staging,-15.17
+EVT550132,2021-09-21,Hetzner,GKE,Patch,996,True,DevOps,prod,-11.34
+EVT111648,2020-10-05,Linode,App Engine,Deploy,3511,False,Platform,qa,382.96
+EVT741203,2022-08-21,Hetzner,Fly.io,Scale Down,3512,True,Frontend,prod,51.29
+EVT351993,2024-11-18,Vultr,ECS,Failover,2780,True,DevOps,qa,209.43
+EVT173791,2020-11-13,AWS,Fargate,Patch,3578,True,DevOps,prod,141.53
+EVT907710,2025-01-27,Cloudflare,GKE,Patch,1503,False,ML,staging,419.97
+EVT793836,2020-11-17,Azure,Cloud Run,Restart,1310,False,Data,dev,9.64
+EVT290314,2020-09-17,GCP,Cloud Run,Restore,2524,False,Frontend,prod,13.72
+EVT940639,2024-05-03,Cloudflare,Fly.io,Patch,2691,True,Data,qa,238.41
+EVT308745,2021-03-03,AWS,Lambda,Restore,329,False,Data,dev,252.35
+EVT143612,2022-09-13,AWS,App Engine,Migration,2453,False,Security,prod,-92.19
+EVT552336,2024-08-10,Oracle Cloud,ECS,Rollback,2670,True,Platform,staging,211.34
+EVT608226,2021-08-19,AWS,Heroku,Rollback,266,False,Platform,staging,488.9
+EVT820199,2022-02-08,Cloudflare,Fly.io,Scale Down,3416,True,DevOps,dev,88.38
+EVT671710,2022-06-21,Vultr,Fly.io,Failover,3108,False,Backend,staging,-95.53
+EVT772927,2021-01-18,Vultr,Cloud Run,Deploy,1482,True,DevOps,dev,-71.6
+EVT501945,2024-11-05,AWS,Heroku,Scale Down,3052,True,ML,prod,-10.14
+EVT528232,2020-04-19,IBM Cloud,Heroku,Patch,3053,False,Frontend,dev,267.96
+EVT678417,2020-05-19,Vultr,Cloud Run,Restart,68,True,ML,qa,111.93
+EVT422805,2022-07-29,GCP,Fly.io,Scale Up,2051,True,Security,dev,52.09
+EVT579575,2021-09-18,Vultr,Fargate,Deploy,1382,False,Data,staging,35.02
+EVT999574,2024-05-28,AWS,App Engine,Migration,32,False,Frontend,qa,422.96
+EVT478233,2020-01-22,GCP,AKS,Scale Down,1375,True,Data,qa,277.03
+EVT494420,2022-06-05,AWS,App Engine,Deploy,1434,True,Platform,dev,286.35
+EVT830053,2022-07-26,Hetzner,App Engine,Backup,2207,True,Platform,qa,243.76
+EVT360728,2023-04-10,GCP,Fly.io,Restart,2001,False,Backend,qa,-8.82
+EVT694490,2024-09-23,Cloudflare,EKS,Scale Down,1338,True,DevOps,qa,384.82
+EVT119167,2023-04-28,GCP,EKS,Scale Up,1871,False,Platform,dev,198.25
+EVT901337,2024-04-24,IBM Cloud,AKS,Restart,2772,True,Backend,prod,-39.57
+EVT952919,2023-07-19,Cloudflare,EKS,Scale Up,1794,False,Platform,staging,40.73
+EVT571878,2021-01-28,Vultr,GKE,Scale Down,3512,True,DevOps,staging,-41.36
+EVT375957,2022-01-27,Azure,Lambda,Backup,2192,True,Backend,dev,131.53
+EVT939074,2021-02-05,Azure,Heroku,Backup,1087,True,Platform,dev,150.11
+EVT523007,2025-05-29,Vultr,ECS,Migration,3119,True,Security,dev,452.1
+EVT142714,2020-03-05,AWS,App Engine,Restore,2363,False,Security,staging,226.69
+EVT443541,2022-08-18,DigitalOcean,EKS,Rollback,3499,False,Frontend,staging,310.76
+EVT821710,2024-03-08,DigitalOcean,Fargate,Restore,441,True,Data,qa,272.6
+EVT847030,2024-06-26,IBM Cloud,Fly.io,Rollback,3278,False,ML,prod,108.53
+EVT894498,2024-09-22,GCP,Cloud Run,Restart,1756,False,DevOps,dev,51.52
+EVT576204,2020-07-09,AWS,EKS,Migration,1493,False,Platform,staging,446.42
+EVT509876,2022-05-26,Vultr,Heroku,Patch,1194,False,Security,dev,40.97
+EVT764578,2023-11-03,Hetzner,Lambda,Backup,3292,False,Data,qa,116.35
+EVT750871,2024-12-26,DigitalOcean,Fly.io,Failover,191,True,Security,staging,65.32
+EVT911487,2024-06-21,Azure,Lambda,Restore,423,False,Backend,staging,128.72
+EVT382463,2022-11-11,IBM Cloud,Fly.io,Rollback,2161,False,DevOps,dev,130.96
+EVT267951,2023-01-28,Vultr,Lambda,Migration,897,False,ML,prod,295.52
+EVT888389,2021-02-27,Oracle Cloud,GKE,Patch,341,True,DevOps,staging,107.3
+EVT219204,2024-07-27,GCP,Fargate,Deploy,676,False,ML,dev,184.89
+EVT411536,2021-09-20,Linode,Fly.io,Scale Down,1830,True,Security,staging,36.0
+EVT750739,2024-12-25,GCP,Fargate,Migration,316,False,ML,staging,428.68
+EVT463063,2022-12-05,Vultr,App Engine,Restore,3338,False,Security,staging,-27.93
+EVT765415,2023-12-15,DigitalOcean,Fargate,Restart,66,False,Frontend,qa,64.32
+EVT573561,2021-02-03,Cloudflare,Fargate,Scale Up,2358,False,DevOps,qa,108.33
+EVT458139,2022-06-18,Linode,Fly.io,Failover,3322,True,Data,prod,204.07
+EVT354715,2024-02-26,IBM Cloud,Cloud Run,Scale Up,1351,True,DevOps,prod,258.39
+EVT373364,2021-11-14,DigitalOcean,GKE,Failover,2718,True,Frontend,prod,121.48
+EVT235647,2022-11-18,Hetzner,Lambda,Restart,2246,False,DevOps,prod,477.68
+EVT985938,2024-05-02,GCP,Fargate,Deploy,3412,False,Frontend,prod,82.57
+EVT441233,2021-03-10,Oracle Cloud,Fargate,Patch,3458,True,DevOps,prod,391.4
+EVT499685,2023-06-09,GCP,Cloud Run,Migration,2762,True,Data,dev,496.24
+EVT467738,2024-12-09,Linode,Lambda,Scale Down,1951,False,ML,dev,-95.68
+EVT749165,2020-06-30,Oracle Cloud,Cloud Run,Rollback,2582,False,ML,prod,-90.64
+EVT106046,2022-09-24,GCP,Fly.io,Patch,1978,True,Security,dev,442.17
+EVT206601,2021-09-30,Cloudflare,App Engine,Rollback,1150,False,Frontend,staging,225.58
+EVT999129,2021-03-11,Hetzner,Heroku,Deploy,3576,False,Backend,qa,155.8
+EVT181668,2024-09-26,Vultr,EKS,Restore,1058,True,ML,prod,129.57
+EVT667152,2021-09-28,Vultr,AKS,Backup,2927,True,Backend,prod,393.91
+EVT733488,2020-03-05,Linode,EKS,Restart,2968,False,Frontend,dev,104.23
+EVT347571,2020-02-14,AWS,ECS,Deploy,1076,False,Security,prod,304.44
+EVT744532,2020-04-07,Vultr,GKE,Restore,1968,True,Backend,prod,-82.88
+EVT616927,2023-07-30,Hetzner,Lambda,Scale Up,3313,False,Backend,staging,24.04
+EVT620351,2021-03-30,Hetzner,Fly.io,Patch,247,False,Platform,staging,-12.32
+EVT780513,2022-03-01,AWS,App Engine,Failover,201,False,Data,staging,113.98
+EVT443273,2024-09-23,Azure,AKS,Migration,3108,False,Frontend,staging,-68.55
+EVT932365,2024-07-29,DigitalOcean,Lambda,Failover,1922,True,Platform,dev,406.08
+EVT201239,2021-02-02,DigitalOcean,Fly.io,Failover,1784,False,Backend,qa,-64.46
+EVT498296,2024-08-14,AWS,EKS,Failover,2305,False,Backend,qa,53.16
+EVT111608,2023-12-05,DigitalOcean,GKE,Restart,2686,True,DevOps,qa,74.58
+EVT929555,2020-05-21,Cloudflare,Fly.io,Rollback,2877,True,Data,dev,151.93
+EVT852023,2020-04-11,Azure,App Engine,Restart,3390,True,Data,prod,-74.71
+EVT233343,2023-01-10,Cloudflare,AKS,Scale Up,780,False,Backend,dev,410.56
+EVT738809,2025-02-13,Cloudflare,Lambda,Restore,2652,False,ML,dev,120.37
+EVT689606,2023-03-03,Azure,AKS,Patch,266,False,Frontend,qa,93.25
+EVT725461,2021-07-08,Cloudflare,Fargate,Backup,1460,False,Frontend,dev,-38.72
+EVT639925,2024-09-28,Vultr,Fly.io,Patch,1789,True,ML,staging,156.89
+EVT527652,2022-05-17,DigitalOcean,Fargate,Deploy,865,True,Security,prod,-53.03
+EVT233819,2023-07-08,GCP,Lambda,Scale Down,2642,False,Frontend,staging,284.6
+EVT813328,2024-05-27,IBM Cloud,AKS,Rollback,1239,False,Security,staging,394.72
+EVT452107,2021-08-13,DigitalOcean,Fargate,Restart,2314,True,ML,qa,431.34
+EVT309921,2023-02-24,Azure,App Engine,Scale Up,1527,False,Backend,prod,273.95
+EVT301633,2025-04-05,DigitalOcean,Lambda,Patch,713,True,Frontend,prod,194.11
+EVT813322,2021-08-09,Hetzner,ECS,Deploy,3225,False,ML,staging,483.27
+EVT368179,2022-08-21,GCP,App Engine,Backup,3197,False,Data,prod,-89.69
+EVT148679,2023-09-22,GCP,EKS,Scale Down,3360,True,Backend,staging,434.09
+EVT850509,2020-10-13,Oracle Cloud,Fly.io,Patch,1493,True,Backend,prod,416.1
+EVT537802,2023-05-06,Vultr,Lambda,Scale Up,787,True,ML,dev,446.73
+EVT203517,2021-06-20,Azure,AKS,Migration,3358,True,Security,staging,147.48
+EVT882794,2020-09-18,GCP,Cloud Run,Restart,1313,True,Data,prod,101.65
+EVT138114,2021-06-30,DigitalOcean,GKE,Failover,1613,False,ML,qa,196.25
+EVT624331,2024-07-16,AWS,GKE,Rollback,2621,False,Platform,prod,24.83
+EVT543250,2023-01-04,IBM Cloud,AKS,Scale Down,721,False,Backend,dev,113.2
+EVT381770,2022-04-28,Cloudflare,EKS,Scale Down,792,False,Platform,staging,-48.07
+EVT994178,2021-11-29,Linode,GKE,Failover,1868,True,Backend,staging,321.92
+EVT205063,2021-12-26,IBM Cloud,App Engine,Patch,568,False,ML,qa,162.22
+EVT915996,2020-11-27,Hetzner,EKS,Scale Up,886,False,Data,dev,-86.86
+EVT808738,2023-04-09,Oracle Cloud,EKS,Failover,2511,False,ML,prod,259.82
+EVT491199,2020-01-26,Linode,Heroku,Migration,2034,False,ML,staging,300.73
+EVT213492,2023-03-12,GCP,Fly.io,Restart,2306,False,Frontend,qa,-29.37
+EVT345872,2025-05-26,GCP,Fly.io,Deploy,152,True,Frontend,prod,117.37
+EVT218571,2022-10-09,DigitalOcean,Heroku,Migration,896,False,Backend,dev,22.62
+EVT273875,2024-12-06,Linode,EKS,Scale Up,2072,False,Data,qa,200.97
+EVT948599,2024-12-22,Vultr,App Engine,Restore,3418,False,Backend,prod,-46.66
+EVT269414,2025-02-14,GCP,EKS,Migration,1457,True,Frontend,dev,405.42
+EVT316788,2024-05-30,Cloudflare,ECS,Patch,2808,False,Security,staging,-53.1
+EVT456424,2021-12-25,Linode,Fargate,Rollback,2720,True,Backend,prod,498.97
+EVT910066,2020-10-21,Linode,App Engine,Failover,1702,True,ML,dev,228.8
+EVT739447,2022-07-13,Cloudflare,Lambda,Patch,3558,False,Backend,dev,440.97
+EVT297489,2020-07-23,IBM Cloud,Fly.io,Restart,3155,False,Backend,prod,1.29
+EVT841554,2024-11-16,Vultr,ECS,Deploy,1742,True,Security,prod,353.96
+EVT637058,2020-08-08,Vultr,EKS,Restart,200,True,Frontend,prod,378.91
+EVT416652,2024-03-06,GCP,Cloud Run,Deploy,1472,True,ML,dev,-91.44
+EVT183040,2023-12-12,Oracle Cloud,Cloud Run,Backup,2582,False,Security,staging,482.17
+EVT821471,2022-04-02,Oracle Cloud,ECS,Restart,300,True,Backend,qa,81.92
+EVT242246,2021-10-17,IBM Cloud,Lambda,Failover,3035,True,Frontend,dev,27.13
+EVT859062,2022-03-25,AWS,Cloud Run,Scale Up,1043,True,ML,prod,172.13
+EVT842221,2023-07-12,IBM Cloud,AKS,Patch,2760,True,ML,qa,216.75
+EVT453811,2024-03-19,Azure,Fargate,Migration,2065,True,DevOps,prod,228.85
+EVT675591,2020-07-28,Azure,AKS,Restart,3213,False,Data,prod,461.45
+EVT267314,2024-05-15,Vultr,EKS,Failover,3299,False,DevOps,staging,-95.19
+EVT898857,2024-09-20,Linode,Fly.io,Deploy,2492,False,Security,staging,114.77
+EVT206446,2024-08-28,DigitalOcean,Fly.io,Rollback,311,False,Frontend,staging,41.44
+EVT561228,2020-04-22,Azure,App Engine,Scale Down,984,False,ML,qa,-98.98
+EVT508185,2020-04-15,IBM Cloud,Lambda,Backup,3131,False,Frontend,qa,8.04
+EVT485662,2021-02-10,Linode,GKE,Backup,571,True,Security,prod,94.0
+EVT351790,2021-04-10,AWS,EKS,Scale Down,3563,True,Frontend,qa,245.23
+EVT947108,2022-05-01,IBM Cloud,Fargate,Restart,280,True,Backend,prod,453.78
+EVT474113,2020-07-06,Cloudflare,ECS,Restore,933,False,ML,dev,-5.27
+EVT532278,2023-09-05,Hetzner,Lambda,Rollback,1512,False,Backend,prod,255.8
+EVT974186,2023-06-13,AWS,Lambda,Restart,2837,True,Backend,prod,113.47
+EVT499487,2023-08-04,DigitalOcean,Lambda,Migration,1774,False,DevOps,staging,140.56
+EVT539053,2024-12-10,Oracle Cloud,App Engine,Rollback,3064,False,Frontend,staging,10.25
+EVT891535,2023-08-01,Azure,Lambda,Scale Up,1336,True,Platform,dev,206.91
+EVT436587,2024-01-25,Azure,Fly.io,Backup,3127,True,Security,dev,257.65
+EVT526067,2021-12-28,Linode,Fargate,Patch,2256,True,Security,staging,107.92
+EVT225079,2023-10-02,Cloudflare,Fargate,Deploy,2804,False,Frontend,prod,472.76
+EVT402434,2020-06-29,Azure,Lambda,Rollback,1329,False,DevOps,staging,84.9
+EVT582574,2022-10-27,Oracle Cloud,EKS,Backup,1373,True,DevOps,qa,18.1
+EVT621612,2023-07-23,AWS,Lambda,Restart,2344,True,Frontend,prod,419.39
+EVT808587,2021-12-10,Azure,ECS,Failover,2579,False,Backend,qa,460.6
+EVT275250,2022-08-09,Azure,GKE,Scale Up,3583,False,Frontend,dev,464.69
+EVT312545,2022-03-04,Linode,ECS,Restore,2658,False,ML,qa,187.26
+EVT420631,2022-03-09,Linode,AKS,Migration,2445,False,Security,staging,-97.14
+EVT926219,2020-07-01,Oracle Cloud,Lambda,Scale Down,548,False,ML,staging,387.07
+EVT970172,2022-07-15,AWS,AKS,Migration,2734,False,DevOps,qa,-57.69
+EVT998342,2023-05-19,IBM Cloud,Fly.io,Rollback,3515,False,DevOps,dev,340.85
+EVT471915,2022-05-15,GCP,ECS,Deploy,3266,True,ML,dev,249.9
+EVT442129,2025-06-19,Azure,ECS,Deploy,3360,False,ML,staging,404.41
+EVT626100,2022-07-27,Cloudflare,App Engine,Migration,298,False,Platform,prod,351.99
+EVT693084,2025-02-14,Hetzner,ECS,Rollback,2759,False,ML,staging,272.39
+EVT299218,2020-11-19,DigitalOcean,Fargate,Restore,2458,True,ML,dev,378.11
+EVT145388,2022-05-17,Cloudflare,EKS,Scale Down,229,True,Frontend,qa,342.03
+EVT957882,2024-02-02,GCP,GKE,Scale Up,206,True,Data,staging,-85.29
+EVT983927,2023-08-24,Azure,Lambda,Restore,2566,False,Security,dev,321.34
+EVT960687,2020-07-18,Azure,Fly.io,Scale Up,149,False,Backend,staging,18.2
+EVT927743,2021-02-23,Oracle Cloud,App Engine,Restore,619,True,Backend,dev,-59.43
+EVT832681,2020-09-02,Oracle Cloud,Fly.io,Failover,2041,False,Platform,staging,224.64
+EVT793532,2022-07-26,Cloudflare,AKS,Backup,2263,False,Data,qa,465.31
+EVT961536,2020-11-16,Oracle Cloud,ECS,Deploy,2605,False,Backend,staging,255.89
+EVT501804,2024-07-16,Hetzner,App Engine,Rollback,1252,False,Security,dev,377.75
+EVT495106,2021-11-24,Linode,Cloud Run,Scale Down,101,False,Backend,prod,129.27
+EVT167723,2021-09-25,Vultr,Cloud Run,Failover,2521,True,ML,qa,-15.27
+EVT281588,2024-09-22,Cloudflare,Heroku,Rollback,262,True,DevOps,prod,210.63
+EVT349158,2025-03-03,Oracle Cloud,Fly.io,Rollback,1191,True,ML,prod,352.88
+EVT179127,2023-12-06,Linode,Fly.io,Migration,1025,True,DevOps,dev,497.42
+EVT576653,2024-03-22,IBM Cloud,Fly.io,Patch,221,False,Frontend,staging,408.14
+EVT279105,2022-06-22,GCP,Fly.io,Scale Up,2341,True,Backend,dev,485.88
+EVT781427,2021-06-24,GCP,ECS,Rollback,2766,False,ML,staging,487.37
+EVT528313,2024-07-14,Azure,Cloud Run,Deploy,2133,False,Platform,prod,466.67
+EVT786589,2023-08-27,Hetzner,Lambda,Scale Up,990,True,Backend,qa,-91.63
+EVT871904,2021-10-17,Linode,Cloud Run,Rollback,159,True,Data,qa,456.32
+EVT283723,2022-04-28,DigitalOcean,Fly.io,Restart,505,False,Backend,dev,458.67
+EVT934747,2022-12-29,Oracle Cloud,Heroku,Patch,347,False,Backend,dev,195.84
+EVT176830,2024-06-24,GCP,ECS,Restart,3230,False,Security,qa,146.33
+EVT624740,2021-07-16,Linode,GKE,Scale Down,703,True,Platform,prod,365.63
+EVT286391,2024-08-31,Cloudflare,GKE,Patch,2140,False,Security,prod,403.43
+EVT677674,2022-01-22,Vultr,GKE,Rollback,3390,True,DevOps,dev,130.39
+EVT238038,2021-01-26,DigitalOcean,Lambda,Patch,2601,False,ML,staging,206.15
+EVT115462,2020-07-18,IBM Cloud,EKS,Restore,470,True,Security,staging,101.96
+EVT338871,2024-07-21,GCP,ECS,Backup,3351,False,Data,prod,-14.28
+EVT199699,2022-03-24,Vultr,Fly.io,Scale Up,1902,False,Platform,qa,207.55
+EVT819754,2024-06-06,Linode,GKE,Restore,319,True,Platform,staging,84.3
+EVT802015,2025-01-13,Linode,EKS,Patch,368,True,Security,dev,184.59
+EVT101755,2023-07-08,Vultr,EKS,Scale Up,2123,True,DevOps,staging,-31.76
+EVT182446,2023-11-28,IBM Cloud,Heroku,Scale Up,1279,True,Platform,dev,342.78
+EVT121925,2021-07-15,IBM Cloud,Cloud Run,Migration,2327,False,ML,dev,-11.99
+EVT443562,2023-02-26,Hetzner,Lambda,Restart,2379,True,Platform,prod,457.87
+EVT719440,2022-07-13,Hetzner,Heroku,Failover,931,True,Frontend,dev,-95.66
+EVT370868,2020-07-31,Cloudflare,App Engine,Rollback,2735,True,Backend,prod,28.69
+EVT564827,2024-05-08,Hetzner,ECS,Rollback,1957,True,Data,prod,132.65
+EVT858470,2022-04-03,Vultr,Cloud Run,Migration,1278,True,Platform,prod,458.68
+EVT647573,2022-09-27,Azure,Heroku,Restart,3152,True,ML,prod,220.73
+EVT701980,2022-03-16,Cloudflare,AKS,Scale Down,3202,False,Frontend,dev,-66.55
+EVT487850,2022-06-19,Azure,Cloud Run,Backup,3101,False,Backend,prod,374.53
+EVT918437,2023-03-14,Hetzner,Lambda,Migration,630,True,Security,prod,144.9
+EVT793127,2025-06-06,IBM Cloud,Fly.io,Restart,453,False,Security,staging,418.55
+EVT171588,2025-01-05,Cloudflare,EKS,Rollback,1802,True,Security,qa,154.09
+EVT963847,2022-12-15,Hetzner,Lambda,Backup,554,True,Security,dev,372.01
+EVT703940,2021-03-17,DigitalOcean,Heroku,Restart,2981,True,Platform,dev,188.85
+EVT916853,2024-11-05,DigitalOcean,Fargate,Rollback,3392,True,Platform,qa,90.58
+EVT463290,2022-02-25,IBM Cloud,GKE,Migration,1297,False,Data,qa,174.53
+EVT451452,2022-07-27,GCP,GKE,Rollback,579,True,Data,prod,-37.26
+EVT822222,2023-09-07,AWS,App Engine,Restore,3150,True,Platform,dev,241.81
+EVT614361,2023-07-16,Cloudflare,AKS,Migration,752,False,Security,dev,-17.65
+EVT582792,2022-05-12,GCP,App Engine,Deploy,2918,True,Backend,dev,423.05
+EVT736904,2024-06-22,Vultr,Cloud Run,Restore,198,False,DevOps,qa,303.38
+EVT801687,2023-11-16,Vultr,Lambda,Deploy,3360,False,Backend,dev,472.24
+EVT268874,2023-04-28,Cloudflare,Fargate,Restore,1535,True,Backend,prod,314.56
+EVT103508,2020-05-12,Oracle Cloud,Lambda,Failover,2233,True,DevOps,prod,68.34
+EVT149743,2021-05-21,Linode,ECS,Patch,2274,False,Platform,prod,-36.38
+EVT418807,2020-03-27,DigitalOcean,ECS,Patch,3018,True,Backend,dev,170.06
+EVT612169,2020-03-17,Cloudflare,EKS,Failover,1335,True,Backend,qa,341.27
+EVT691006,2020-01-15,IBM Cloud,ECS,Scale Down,1622,True,Platform,prod,209.8
+EVT302272,2024-04-22,Vultr,ECS,Restart,2178,True,Data,staging,145.14
+EVT534803,2020-06-11,Hetzner,Lambda,Migration,1828,False,DevOps,qa,450.31
+EVT579926,2021-10-13,Azure,Fly.io,Migration,2937,False,Security,staging,313.36
+EVT753035,2020-07-22,DigitalOcean,Cloud Run,Restore,2595,False,ML,prod,302.97
+EVT377644,2020-07-16,Azure,Cloud Run,Patch,3414,True,Platform,qa,351.35
+EVT595256,2020-03-13,DigitalOcean,EKS,Restore,3300,False,Frontend,dev,-75.44
+EVT550842,2020-11-29,IBM Cloud,Cloud Run,Restore,334,False,Data,dev,418.37
+EVT206349,2021-04-07,Cloudflare,GKE,Failover,827,False,DevOps,qa,452.58
+EVT978617,2024-01-04,GCP,Cloud Run,Scale Up,94,True,Backend,dev,401.78
+EVT955172,2023-09-06,Vultr,Cloud Run,Scale Down,2266,True,ML,prod,461.37
+EVT425752,2020-02-04,IBM Cloud,ECS,Scale Up,1282,False,ML,qa,312.4
+EVT305541,2024-06-17,DigitalOcean,Fargate,Scale Up,888,False,Security,staging,188.91
+EVT338272,2021-04-21,AWS,Heroku,Failover,52,True,Frontend,dev,365.94
+EVT424939,2022-03-23,Vultr,Cloud Run,Scale Down,3123,True,Platform,prod,485.92
+EVT144035,2024-11-07,Cloudflare,App Engine,Restart,2467,False,ML,qa,-38.97
+EVT582865,2024-06-30,Oracle Cloud,EKS,Backup,2324,True,ML,prod,317.05
+EVT856173,2023-03-15,Cloudflare,Heroku,Restart,1630,False,Data,prod,179.22
+EVT725678,2023-03-22,DigitalOcean,GKE,Rollback,3086,True,Backend,dev,142.38
+EVT270906,2021-10-14,Linode,ECS,Scale Up,287,True,Security,prod,-14.51
+EVT127096,2021-12-10,Linode,Fly.io,Patch,1535,True,DevOps,prod,359.1
+EVT412282,2021-07-15,GCP,App Engine,Migration,3492,False,Security,staging,-75.24
+EVT492557,2024-01-29,Linode,AKS,Backup,1532,False,Backend,staging,-86.95
+EVT219132,2022-07-12,DigitalOcean,Heroku,Failover,737,True,ML,prod,92.25
+EVT581803,2020-02-29,GCP,Lambda,Backup,2908,False,Security,prod,479.97
+EVT797345,2022-07-23,Azure,EKS,Scale Down,630,False,ML,staging,398.53
+EVT247618,2021-04-10,Linode,Fargate,Patch,1727,False,Data,dev,461.31
+EVT506813,2024-11-07,Vultr,App Engine,Scale Down,3407,True,Frontend,prod,480.57
+EVT407796,2022-10-31,IBM Cloud,AKS,Migration,2665,True,Data,qa,115.4
+EVT764346,2025-03-30,IBM Cloud,ECS,Patch,2174,False,Security,qa,229.49
+EVT513639,2024-08-09,IBM Cloud,App Engine,Rollback,3182,True,Frontend,staging,169.06
+EVT353835,2021-06-27,Hetzner,Heroku,Scale Up,3476,False,DevOps,qa,107.52
+EVT292507,2023-09-28,Vultr,Fargate,Scale Down,1341,True,DevOps,qa,188.33
+EVT512411,2021-05-07,IBM Cloud,GKE,Restart,1170,False,Security,qa,164.79
+EVT566559,2025-04-10,Hetzner,Lambda,Failover,1830,True,DevOps,staging,-59.61
+EVT662961,2022-06-17,Azure,Fargate,Backup,3583,False,DevOps,qa,300.42
+EVT630072,2024-06-15,Vultr,ECS,Backup,2739,False,Security,staging,470.98
+EVT446566,2023-11-06,AWS,App Engine,Backup,2196,False,Data,staging,-13.46
+EVT173057,2022-04-09,Oracle Cloud,Cloud Run,Migration,1358,True,ML,qa,414.53
+EVT909394,2020-08-20,DigitalOcean,Lambda,Rollback,548,True,Frontend,prod,305.99
+EVT344781,2023-12-29,Vultr,AKS,Failover,2060,False,ML,prod,218.99
+EVT971207,2024-02-07,Hetzner,Heroku,Migration,1294,True,Security,dev,162.02
+EVT529768,2024-07-12,AWS,GKE,Backup,62,False,ML,staging,268.45
+EVT585609,2020-03-16,GCP,App Engine,Patch,2839,True,Backend,qa,84.95
+EVT873812,2020-09-30,IBM Cloud,ECS,Patch,1376,True,Security,dev,330.96
+EVT688497,2022-07-15,Oracle Cloud,App Engine,Rollback,1558,True,Backend,prod,464.41
+EVT288642,2020-11-21,Linode,GKE,Rollback,882,True,ML,prod,-64.08
+EVT186259,2024-03-09,IBM Cloud,Fly.io,Restore,215,True,Security,dev,165.71
+EVT819082,2021-10-07,DigitalOcean,App Engine,Backup,2808,False,Backend,dev,311.99
+EVT327117,2020-11-02,Vultr,AKS,Scale Down,2488,True,Backend,staging,496.55
+EVT840429,2020-05-15,Vultr,Lambda,Migration,1603,False,ML,staging,115.0
+EVT637882,2023-08-06,AWS,Heroku,Restart,1602,False,Backend,staging,246.58
+EVT919576,2022-07-17,DigitalOcean,Heroku,Restart,3105,False,Data,staging,184.51
+EVT779278,2021-01-23,Linode,EKS,Scale Up,1067,False,Data,dev,108.62
+EVT668126,2023-06-12,AWS,Fly.io,Deploy,1559,False,Platform,prod,244.2
+EVT590074,2022-12-10,Oracle Cloud,EKS,Migration,607,False,Frontend,qa,332.3
+EVT447706,2022-10-25,Vultr,Fly.io,Failover,2271,False,Backend,dev,60.75
+EVT415128,2022-03-07,Oracle Cloud,GKE,Scale Up,2986,False,Platform,staging,312.4
+EVT144961,2023-04-01,Azure,Fargate,Restart,2404,True,Security,prod,253.33
+EVT196519,2023-11-04,GCP,AKS,Scale Up,160,True,Platform,prod,104.74
+EVT201026,2020-10-10,Vultr,App Engine,Rollback,866,False,ML,dev,-80.77
+EVT404774,2024-09-16,GCP,ECS,Patch,681,True,Data,prod,-99.27
+EVT663531,2024-10-26,Linode,Fargate,Backup,1527,True,ML,prod,350.54
+EVT315631,2020-12-26,Azure,ECS,Deploy,1953,True,Frontend,qa,205.69
+EVT400872,2021-05-06,Azure,ECS,Backup,1055,False,Data,dev,497.92
+EVT329887,2020-06-07,AWS,Lambda,Scale Up,899,True,ML,dev,386.6
+EVT354495,2022-07-03,Hetzner,Fargate,Scale Down,230,False,ML,dev,222.84
+EVT180905,2023-06-25,Hetzner,Cloud Run,Patch,2472,False,ML,staging,-16.84
+EVT316041,2020-07-09,Azure,GKE,Scale Up,1462,False,ML,staging,341.27
+EVT276581,2023-11-12,Oracle Cloud,EKS,Backup,2230,True,Frontend,prod,-23.44
+EVT913226,2024-04-22,DigitalOcean,Fargate,Deploy,2720,False,Data,prod,174.36
+EVT972010,2023-06-23,Azure,Cloud Run,Restart,2924,False,Frontend,qa,95.53
+EVT731755,2025-05-27,Linode,GKE,Rollback,949,True,Frontend,qa,380.25
+EVT974328,2022-09-23,Oracle Cloud,GKE,Deploy,539,False,Backend,qa,382.6
+EVT432706,2023-05-16,Hetzner,Lambda,Failover,1150,False,ML,dev,122.71
+EVT324107,2023-12-22,GCP,EKS,Failover,64,True,Platform,dev,232.87
+EVT461717,2022-10-28,Linode,AKS,Migration,784,True,Security,qa,109.98
+EVT979170,2021-01-18,Linode,GKE,Failover,638,False,Frontend,staging,-33.73
+EVT107021,2020-12-20,Oracle Cloud,Heroku,Backup,3339,True,Platform,prod,193.17
+EVT555814,2025-06-21,Hetzner,Cloud Run,Failover,2026,True,Data,dev,247.29
+EVT750639,2020-01-06,GCP,Fly.io,Migration,2720,False,Backend,staging,107.3
+EVT250518,2021-01-21,Cloudflare,App Engine,Deploy,710,True,DevOps,prod,429.6
+EVT633489,2022-08-23,AWS,EKS,Deploy,169,True,Backend,staging,492.89
+EVT476380,2021-04-27,Azure,AKS,Deploy,2224,True,ML,dev,130.09
+EVT903563,2020-04-10,Vultr,Fly.io,Restore,129,False,Data,qa,-57.47
+EVT568697,2020-08-26,AWS,GKE,Restart,1930,True,Frontend,qa,394.66
+EVT692718,2023-06-11,GCP,GKE,Backup,789,True,Platform,qa,151.23
+EVT161119,2024-02-16,Hetzner,Heroku,Restore,2583,False,Data,qa,367.3
+EVT291689,2022-08-10,Oracle Cloud,GKE,Migration,86,True,Platform,dev,-68.08
+EVT822174,2021-09-17,DigitalOcean,EKS,Migration,3373,True,Backend,qa,370.76
+EVT163753,2025-03-26,DigitalOcean,AKS,Restart,365,False,ML,dev,366.76
+EVT766589,2024-03-02,DigitalOcean,ECS,Restart,1567,False,Data,qa,137.93
+EVT766347,2025-03-24,IBM Cloud,ECS,Failover,3514,True,Frontend,staging,328.57
+EVT419829,2020-01-18,AWS,EKS,Deploy,3432,True,Backend,qa,57.86
+EVT569076,2022-11-11,IBM Cloud,Fargate,Rollback,75,False,Backend,staging,14.29
+EVT289208,2020-10-28,DigitalOcean,Heroku,Scale Down,919,False,Data,staging,285.32
+EVT248148,2024-11-18,Oracle Cloud,Lambda,Restart,1354,True,DevOps,dev,65.57
+EVT593580,2022-10-08,Hetzner,App Engine,Backup,2212,False,Platform,qa,-52.9
+EVT832234,2023-08-27,AWS,EKS,Deploy,1444,True,Platform,prod,217.8
+EVT499731,2020-11-29,IBM Cloud,Fargate,Failover,3085,True,ML,staging,275.3
+EVT316125,2025-05-14,IBM Cloud,Heroku,Failover,354,False,DevOps,staging,136.86
+EVT717444,2023-08-08,Hetzner,Lambda,Rollback,1315,False,Security,dev,305.64
+EVT150165,2023-08-21,AWS,Heroku,Backup,1522,False,Platform,dev,176.56
+EVT203297,2025-04-23,Oracle Cloud,GKE,Restore,3127,True,Security,staging,462.63
+EVT615064,2020-04-21,Vultr,Cloud Run,Restart,1054,False,ML,dev,-90.08
+EVT800055,2021-02-09,Vultr,GKE,Scale Down,2079,False,Security,dev,411.57
+EVT675835,2025-04-11,IBM Cloud,AKS,Failover,929,True,Data,dev,494.48
+EVT575603,2020-04-04,GCP,Fargate,Backup,1027,True,Platform,qa,296.66
+EVT170020,2020-04-06,Hetzner,App Engine,Scale Down,1650,True,Frontend,dev,373.96
+EVT966358,2023-03-03,Linode,GKE,Scale Up,1942,True,DevOps,prod,220.4
+EVT506918,2020-12-03,Linode,Fargate,Patch,1718,True,Data,prod,80.41
+EVT629986,2022-06-07,Cloudflare,ECS,Deploy,2506,False,Data,qa,418.31
+EVT205203,2020-06-22,Vultr,AKS,Restore,2369,True,Platform,prod,323.69
+EVT604170,2021-10-03,Vultr,ECS,Restart,903,False,ML,staging,-86.58
+EVT616999,2021-10-20,Oracle Cloud,Lambda,Migration,816,True,Frontend,staging,200.96
+EVT720486,2022-04-15,Cloudflare,GKE,Restore,2815,False,DevOps,qa,91.86
+EVT513865,2023-01-22,Hetzner,Lambda,Restart,1304,False,Platform,qa,461.77
+EVT799928,2023-11-01,Azure,AKS,Deploy,1709,True,Frontend,dev,217.23
+EVT352289,2020-04-21,AWS,Lambda,Patch,2195,True,Security,qa,120.94
+EVT756819,2025-05-07,Oracle Cloud,Cloud Run,Restart,2532,True,Security,prod,204.17
+EVT464891,2024-09-22,Oracle Cloud,Cloud Run,Restore,2242,True,DevOps,staging,164.39
+EVT271530,2025-03-31,Linode,Fargate,Restore,3213,True,Frontend,prod,198.02
+EVT975895,2023-11-05,Oracle Cloud,AKS,Restore,328,True,Data,qa,-48.38
+EVT614931,2022-07-14,GCP,GKE,Deploy,930,False,DevOps,staging,-68.04
+EVT615311,2024-11-20,Oracle Cloud,ECS,Rollback,2045,False,Frontend,qa,354.11
+EVT374424,2020-08-04,Linode,Fly.io,Rollback,2061,False,Security,prod,-89.22
+EVT165189,2020-02-27,AWS,GKE,Scale Down,983,True,Platform,staging,332.86
+EVT389707,2024-08-15,Vultr,Fly.io,Deploy,1050,True,DevOps,prod,335.98
+EVT359245,2024-09-05,Cloudflare,AKS,Rollback,1460,True,ML,staging,179.64
+EVT615921,2025-04-07,Azure,Cloud Run,Restart,1028,False,Security,qa,470.34
+EVT437959,2022-02-11,GCP,Heroku,Restart,1751,True,Frontend,staging,23.82
+EVT516466,2025-04-17,DigitalOcean,Fly.io,Backup,1272,False,DevOps,prod,74.9
+EVT583798,2024-02-28,GCP,Fly.io,Scale Up,2861,True,Platform,staging,33.67
+EVT647536,2024-12-23,Azure,ECS,Patch,1733,True,ML,qa,220.82
+EVT942303,2024-05-13,Cloudflare,ECS,Restore,293,True,Data,qa,146.86
+EVT746940,2023-04-03,GCP,ECS,Failover,3461,True,Security,qa,421.58
+EVT806799,2020-02-24,Vultr,ECS,Migration,1459,False,Platform,dev,455.79
+EVT868958,2022-05-18,DigitalOcean,Fly.io,Backup,1816,False,ML,qa,194.27
+EVT605832,2021-03-14,Vultr,EKS,Deploy,1898,False,DevOps,qa,214.69
+EVT301475,2023-09-04,Oracle Cloud,Fargate,Scale Down,3436,True,ML,staging,67.43
+EVT909844,2021-08-01,GCP,AKS,Migration,2047,False,Platform,dev,169.28
+EVT568458,2021-05-18,Vultr,App Engine,Restart,3446,False,DevOps,dev,-6.75
+EVT582250,2024-12-02,Oracle Cloud,AKS,Rollback,1023,True,DevOps,dev,208.37
+EVT560129,2023-10-25,Vultr,Fly.io,Scale Up,3277,True,Backend,staging,253.05
+EVT956500,2021-12-10,DigitalOcean,Fargate,Migration,2538,True,DevOps,staging,198.9
+EVT816888,2020-03-06,Linode,Fly.io,Failover,2977,True,Platform,prod,150.46
+EVT297576,2023-11-03,GCP,App Engine,Restart,925,False,Frontend,prod,237.78
+EVT615966,2021-09-27,Linode,EKS,Restore,1173,False,Data,prod,-32.92
+EVT561211,2024-03-25,Azure,Cloud Run,Failover,2169,False,Platform,qa,43.76
+EVT311854,2022-05-15,DigitalOcean,EKS,Failover,1031,True,Data,staging,278.68
+EVT917209,2023-11-22,Hetzner,Fargate,Scale Up,1094,True,ML,qa,-1.63
+EVT797018,2022-10-05,AWS,GKE,Scale Down,589,True,Frontend,qa,154.31
+EVT164870,2020-05-09,Cloudflare,GKE,Restore,1910,True,Data,prod,-95.65
+EVT924217,2021-11-14,Cloudflare,Fly.io,Failover,655,True,Data,prod,446.03
+EVT737787,2023-02-01,AWS,AKS,Scale Up,327,True,DevOps,qa,-80.59
+EVT136644,2021-01-25,IBM Cloud,ECS,Rollback,3560,True,Data,staging,77.22
+EVT605911,2025-01-15,IBM Cloud,GKE,Restart,1674,False,Frontend,dev,96.6
+EVT945748,2021-01-10,Oracle Cloud,Lambda,Patch,1496,True,Data,dev,347.6
+EVT191357,2021-12-15,Hetzner,ECS,Scale Down,101,True,Data,staging,39.62
+EVT532085,2024-01-04,IBM Cloud,Heroku,Migration,1368,True,DevOps,qa,462.35
+EVT374632,2021-03-03,DigitalOcean,AKS,Patch,3475,True,DevOps,prod,147.93
+EVT342224,2022-03-25,IBM Cloud,Fargate,Deploy,3310,False,Security,qa,268.0
+EVT985181,2024-07-12,Linode,Fargate,Restore,2565,True,Platform,staging,58.85
+EVT423945,2024-06-19,DigitalOcean,AKS,Restart,3512,False,ML,qa,64.82
+EVT712347,2020-05-12,DigitalOcean,Lambda,Patch,105,True,Security,dev,17.8
+EVT468219,2024-02-14,GCP,Heroku,Restart,165,False,Backend,staging,260.63
+EVT370004,2023-07-28,Hetzner,App Engine,Rollback,3198,True,Backend,qa,-48.52
+EVT136216,2021-09-04,Cloudflare,Fly.io,Rollback,3550,True,Data,dev,487.55
+EVT346965,2025-06-01,Vultr,Cloud Run,Backup,2918,True,Security,prod,245.52
+EVT265917,2023-08-18,AWS,App Engine,Deploy,2485,True,Data,staging,43.48
+EVT808985,2024-02-13,Azure,Lambda,Migration,525,False,ML,staging,-19.54
+EVT679243,2022-05-27,DigitalOcean,Fargate,Rollback,460,True,Security,dev,487.16
+EVT879367,2020-08-09,Azure,Heroku,Scale Down,15,True,Data,staging,422.58
+EVT894981,2022-12-25,GCP,Heroku,Scale Down,2690,True,Frontend,dev,-30.44
+EVT617861,2023-03-14,GCP,Fargate,Backup,1643,True,Security,qa,-95.28
+EVT750295,2024-07-16,GCP,GKE,Backup,581,True,Backend,staging,467.56
+EVT837315,2021-10-30,Cloudflare,GKE,Scale Down,3001,True,Frontend,staging,-50.61
+EVT491476,2021-05-21,DigitalOcean,ECS,Scale Up,2920,False,Security,staging,331.01
+EVT471247,2023-11-30,AWS,Cloud Run,Deploy,2358,False,DevOps,dev,376.02
+EVT797436,2022-10-13,GCP,ECS,Restore,684,True,DevOps,staging,74.14
+EVT504924,2023-01-26,Azure,GKE,Migration,802,False,Backend,qa,-97.65
+EVT648599,2022-06-02,IBM Cloud,Fargate,Scale Down,584,True,Backend,staging,474.8
+EVT364451,2020-11-21,Hetzner,Lambda,Backup,3571,True,Data,prod,-4.86
+EVT363584,2020-08-01,IBM Cloud,App Engine,Scale Up,2140,False,Platform,dev,186.09
+EVT740706,2020-01-16,IBM Cloud,Cloud Run,Backup,1164,True,Data,qa,87.31
+EVT386354,2021-07-04,GCP,EKS,Patch,1881,False,Security,prod,132.03
+EVT437368,2021-01-08,DigitalOcean,Lambda,Scale Up,2376,True,Security,staging,60.85
+EVT976430,2021-07-04,Vultr,Lambda,Restart,2982,False,DevOps,dev,91.55
+EVT105411,2024-03-23,Vultr,Fly.io,Backup,1982,False,Platform,dev,196.46
+EVT851827,2023-01-18,GCP,App Engine,Backup,118,False,Data,staging,107.77
+EVT847857,2020-01-02,GCP,ECS,Scale Up,771,True,Frontend,staging,295.63
+EVT570387,2022-06-27,GCP,Cloud Run,Failover,3551,False,ML,qa,-0.99
+EVT643155,2021-05-27,Cloudflare,AKS,Migration,484,False,Backend,staging,-96.52
+EVT887980,2022-05-20,Vultr,AKS,Deploy,3527,True,ML,staging,-87.2
+EVT596953,2023-08-06,Vultr,EKS,Failover,2059,True,Backend,prod,248.16
+EVT235659,2021-12-30,Azure,GKE,Deploy,2654,False,Platform,staging,17.32
+EVT462287,2023-10-22,IBM Cloud,Fargate,Failover,340,True,DevOps,staging,193.94
+EVT916365,2023-04-04,Azure,Fly.io,Failover,51,True,Frontend,prod,-86.35
+EVT933901,2023-10-09,Azure,AKS,Backup,2453,True,Platform,dev,402.51
+EVT699969,2025-06-21,Cloudflare,Heroku,Restore,1019,False,Platform,dev,457.02
+EVT277039,2022-06-02,AWS,Lambda,Scale Up,3448,True,Frontend,prod,230.57
+EVT997244,2023-08-21,Linode,Fargate,Deploy,56,True,Data,prod,194.43
+EVT925199,2021-12-11,AWS,ECS,Restore,1347,True,Frontend,qa,-91.9
+EVT634871,2024-12-29,Vultr,Fly.io,Patch,3371,True,Security,prod,224.81
+EVT222753,2025-04-21,DigitalOcean,GKE,Scale Up,579,False,Data,prod,-87.08
+EVT700349,2023-04-09,Cloudflare,Fargate,Restart,2371,False,DevOps,prod,367.55
+EVT215322,2022-02-03,Cloudflare,EKS,Scale Down,1666,False,Platform,qa,48.86
+EVT231944,2023-11-28,DigitalOcean,Fly.io,Deploy,3096,True,Backend,dev,261.32
+EVT546770,2022-11-02,IBM Cloud,Heroku,Scale Down,1107,True,Security,staging,491.49
+EVT818391,2023-11-09,Linode,Heroku,Migration,2580,False,DevOps,dev,87.34
+EVT789087,2024-10-28,Azure,Fly.io,Patch,2762,False,Platform,qa,-50.97
+EVT709773,2021-09-10,Linode,Fargate,Deploy,187,False,DevOps,prod,345.03
+EVT838998,2024-03-04,AWS,Lambda,Patch,777,True,Data,staging,441.64
+EVT754386,2020-10-31,GCP,Fargate,Scale Up,832,False,DevOps,dev,351.98
+EVT190866,2022-02-02,DigitalOcean,Heroku,Restore,2649,False,Data,staging,390.82
+EVT215574,2023-09-10,IBM Cloud,Lambda,Restore,1914,True,Data,prod,-61.42
+EVT418661,2020-10-25,GCP,GKE,Restore,3117,False,ML,dev,258.45
+EVT220247,2023-07-01,Azure,ECS,Patch,2755,False,DevOps,qa,23.17
+EVT513050,2023-09-01,Hetzner,ECS,Restart,2252,True,Frontend,staging,-47.08
+EVT927346,2022-07-11,IBM Cloud,EKS,Deploy,2871,True,ML,prod,434.35
+EVT965889,2020-08-08,AWS,ECS,Scale Down,2279,True,Backend,dev,402.65
+EVT346627,2020-11-21,Hetzner,App Engine,Restart,2333,False,DevOps,prod,285.04
+EVT610780,2022-10-22,DigitalOcean,App Engine,Rollback,1848,True,Frontend,dev,423.51
+EVT520170,2023-04-01,Vultr,EKS,Scale Down,1109,False,ML,dev,220.3
+EVT723357,2021-02-23,AWS,Cloud Run,Failover,1122,True,ML,prod,264.97
+EVT172845,2020-03-09,AWS,ECS,Failover,1339,False,ML,prod,261.73
+EVT835596,2021-03-18,Oracle Cloud,Lambda,Rollback,1633,False,ML,staging,133.61
+EVT503492,2021-08-12,AWS,Lambda,Deploy,1835,False,DevOps,dev,238.36
+EVT702555,2023-03-06,AWS,ECS,Restart,89,True,DevOps,qa,168.45
+EVT160174,2023-03-24,GCP,Fargate,Failover,1544,False,DevOps,prod,382.7
+EVT441875,2023-05-24,Azure,EKS,Restore,1571,False,Backend,qa,73.58
+EVT384724,2021-12-25,DigitalOcean,Heroku,Scale Down,2437,True,DevOps,dev,420.63
+EVT866310,2022-06-09,Hetzner,App Engine,Restart,2318,True,Frontend,qa,473.28
+EVT211144,2024-06-12,Azure,ECS,Restore,2250,True,DevOps,qa,276.64
+EVT936062,2023-07-14,Vultr,ECS,Scale Down,725,True,DevOps,qa,-76.11
+EVT955081,2021-03-22,AWS,Fargate,Restore,499,False,Security,qa,-22.85
+EVT853253,2020-12-19,DigitalOcean,App Engine,Restore,2234,True,DevOps,prod,-0.75
+EVT561242,2022-08-06,Hetzner,GKE,Patch,3491,True,ML,prod,169.91
+EVT627292,2024-10-26,IBM Cloud,Cloud Run,Scale Up,1083,False,Data,qa,369.91
+EVT935156,2025-06-12,AWS,EKS,Restart,3567,True,Platform,dev,264.96
+EVT531272,2021-10-08,Linode,GKE,Scale Up,1391,False,Frontend,dev,227.04
+EVT936161,2022-06-21,Cloudflare,App Engine,Rollback,2442,False,DevOps,dev,244.19
+EVT745166,2020-02-06,GCP,Cloud Run,Deploy,2842,True,Frontend,dev,458.51
+EVT415306,2021-09-29,Cloudflare,ECS,Scale Up,2663,False,Backend,prod,152.6
+EVT358121,2023-02-03,Cloudflare,Fargate,Scale Down,3257,True,Data,qa,134.22
+EVT521860,2022-09-22,DigitalOcean,AKS,Restart,2643,False,Backend,prod,480.42
+EVT352297,2020-07-31,DigitalOcean,Fargate,Failover,2436,False,DevOps,qa,452.64
+EVT464030,2024-05-23,Vultr,GKE,Rollback,541,False,Frontend,prod,377.42
+EVT558922,2023-02-01,Oracle Cloud,ECS,Scale Down,1345,True,Security,qa,340.96
+EVT151181,2024-11-25,GCP,Fly.io,Scale Up,604,False,DevOps,qa,149.08
+EVT316339,2024-10-20,Cloudflare,Lambda,Patch,743,False,DevOps,prod,176.67
+EVT759803,2025-05-16,Linode,AKS,Migration,1411,False,ML,prod,402.72
+EVT313925,2020-09-17,Hetzner,GKE,Scale Down,1379,False,Backend,qa,452.25
+EVT105706,2020-06-17,Vultr,AKS,Scale Down,833,True,Security,prod,-69.08
+EVT440048,2024-10-31,Oracle Cloud,EKS,Restart,3404,False,Data,dev,-89.76
+EVT575177,2020-07-11,Vultr,App Engine,Scale Down,957,True,Platform,prod,104.07
+EVT409349,2023-11-28,Vultr,Lambda,Patch,3487,False,Backend,qa,103.69
+EVT819783,2020-08-06,Vultr,Cloud Run,Restore,3480,True,Backend,qa,72.61
+EVT257989,2020-08-14,DigitalOcean,AKS,Failover,1704,False,Frontend,qa,351.0
+EVT496578,2022-02-25,Oracle Cloud,Fly.io,Scale Down,2948,True,Backend,staging,-3.41
+EVT555127,2024-04-01,Vultr,Heroku,Deploy,1915,True,DevOps,staging,421.61
+EVT187745,2024-08-30,DigitalOcean,App Engine,Backup,1081,True,Backend,dev,-39.74
+EVT208886,2023-01-20,Vultr,Lambda,Scale Down,1194,True,Platform,prod,181.5
+EVT847991,2020-05-28,Cloudflare,Cloud Run,Restart,2861,False,Security,dev,429.67
+EVT558200,2024-02-18,Hetzner,Fly.io,Migration,621,False,Backend,qa,170.79
+EVT208279,2020-07-28,Linode,GKE,Scale Up,181,True,Frontend,dev,313.98
+EVT602854,2023-11-18,IBM Cloud,GKE,Backup,1400,False,Frontend,staging,24.91
+EVT106097,2020-04-06,Azure,AKS,Restart,735,True,Backend,qa,-45.06
+EVT503761,2021-09-29,Oracle Cloud,Lambda,Scale Down,3019,False,DevOps,qa,276.13
+EVT267615,2025-02-22,GCP,GKE,Rollback,1302,True,ML,staging,165.16
+EVT985632,2020-01-18,Cloudflare,Fly.io,Scale Down,2976,True,Data,qa,157.38
+EVT369131,2020-09-14,AWS,GKE,Rollback,2047,True,DevOps,prod,-53.32
+EVT742307,2024-11-13,GCP,EKS,Restart,1612,True,DevOps,dev,11.56
+EVT149092,2021-09-29,Cloudflare,App Engine,Migration,1715,False,Security,dev,-46.63
+EVT309962,2023-01-27,Cloudflare,App Engine,Scale Down,1939,True,Backend,qa,363.51
+EVT916689,2022-12-20,Oracle Cloud,Fly.io,Scale Up,3027,True,Backend,dev,373.54
+EVT290195,2021-09-21,IBM Cloud,Heroku,Restore,2234,True,Data,qa,259.14
+EVT860331,2023-12-26,Hetzner,App Engine,Backup,1942,False,Frontend,dev,28.0
+EVT469631,2025-05-25,Cloudflare,AKS,Restore,2326,True,Frontend,qa,41.62
+EVT176466,2020-12-06,IBM Cloud,App Engine,Scale Down,1066,False,Frontend,prod,469.48
+EVT525941,2020-03-10,Vultr,Cloud Run,Backup,2233,True,ML,staging,-13.0
+EVT323852,2023-08-09,IBM Cloud,Cloud Run,Failover,3274,False,Frontend,qa,373.42
+EVT800083,2024-06-19,IBM Cloud,Heroku,Restart,2156,False,Platform,qa,366.98
+EVT929488,2024-11-20,IBM Cloud,Cloud Run,Patch,334,False,Backend,prod,277.59
+EVT585982,2020-10-14,Cloudflare,Fly.io,Rollback,1056,True,Data,prod,187.79
+EVT330075,2021-02-19,Cloudflare,GKE,Restart,964,True,Data,qa,371.46
+EVT795337,2022-03-23,GCP,AKS,Scale Down,3008,False,Frontend,dev,120.15
+EVT768438,2025-02-28,Azure,App Engine,Failover,3192,True,Platform,staging,164.89
+EVT979613,2025-05-27,AWS,ECS,Backup,1812,True,DevOps,qa,236.98
+EVT352913,2024-10-12,Cloudflare,Fly.io,Scale Down,1050,False,ML,qa,-3.46
+EVT849125,2022-09-07,DigitalOcean,Lambda,Failover,479,True,Platform,staging,229.4
+EVT265886,2022-11-24,Cloudflare,GKE,Restore,3447,True,Security,dev,-92.11
+EVT347705,2023-06-28,Vultr,Cloud Run,Restore,2620,False,Frontend,prod,117.95
+EVT510210,2022-11-09,GCP,App Engine,Rollback,2809,True,Frontend,qa,-20.13
+EVT626622,2021-11-14,Hetzner,ECS,Scale Up,297,False,Security,qa,455.58
+EVT807699,2022-08-04,Azure,Cloud Run,Scale Down,3355,True,Frontend,dev,423.05
+EVT529428,2024-11-13,DigitalOcean,GKE,Restart,2432,False,Frontend,staging,290.12
+EVT173074,2021-08-29,IBM Cloud,ECS,Scale Down,1004,False,Frontend,dev,70.35
+EVT938561,2020-01-07,GCP,AKS,Scale Up,577,True,ML,dev,235.91
+EVT314406,2020-06-10,Azure,EKS,Patch,3593,True,DevOps,staging,-85.72
+EVT693367,2023-12-07,Azure,AKS,Scale Up,2922,True,Backend,dev,426.18
+EVT948730,2022-10-20,Hetzner,ECS,Failover,1801,True,Platform,qa,422.48
+EVT311101,2023-11-27,Vultr,AKS,Restore,679,False,Security,qa,169.02
+EVT163297,2023-11-01,AWS,EKS,Failover,2721,False,Data,staging,96.65
+EVT993740,2021-08-24,Cloudflare,ECS,Scale Up,1501,False,ML,prod,338.43
+EVT247975,2020-07-04,Oracle Cloud,App Engine,Patch,778,True,DevOps,staging,102.86
+EVT364747,2023-11-03,Oracle Cloud,ECS,Restart,1597,False,ML,staging,179.01
